@@ -26,7 +26,7 @@ The schematic below shows the relationship between the handler files and an arbi
 First we will look at the Initialization handler. This is the only handler in the framework that runs only once as soon as you begin simulation in LTLMoP. As shown in the system architecture diagram, this handler serves the purpose of populating the Project with shared data that will be used by other handlers, and starting any processes necessary, such as external calls to activate robots or simulators or to begin collecting data from a pose provider (such as Vicon).
 
 The skeleton initHandler looks as follows:
- <nowiki>
+ 
  import sys, time
  
  class initHandler:
