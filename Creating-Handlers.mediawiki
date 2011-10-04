@@ -6,7 +6,7 @@ LTLMoP allows us to use a language very close to structured English in order to 
 
 The general state-based architecture for LTLMoP is shown below. Information about the region the robot is in, its sensor values and  custom prepositions will generate a state for the robot. Based on this state, LTLMoP then looks at the structured English specifications we have written and instructs the robot to transition to a new region, turn actuators on and off, and modifies the custom prepositions. Custom prepositions are user-defined Boolean (True/False) values that can make writing new specifications easier (much like abbreviating something that would perhaps be too long to type multiple times). For instance, we could write a custom preposition '''"AllOff"''' to denote that a robot's sensors are currently all reading false. Think about how much time we could save for a robot with 100 sensors in this case!
 
-<center>[[File: ltlarch.png|800px]]</center>
+<center>[[File: http://ltlmop.github.com/wiki-images/800px-Ltlarchitecture.png|800px]]</center>
 <center>''LTLMoP Architecture Schematic''</center>
 
 
