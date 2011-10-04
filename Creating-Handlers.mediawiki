@@ -27,7 +27,7 @@ First we will look at the Initialization handler. This is the only handler in th
 
 The skeleton initHandler looks as follows:
  
- import sys, time
+ import sys, time\n\n
  
  class initHandler:
      def __init__(self, proj, calib=False):
