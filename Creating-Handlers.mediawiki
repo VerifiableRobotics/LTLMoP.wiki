@@ -26,8 +26,8 @@ The schematic below shows the relationship between the handler files and an arbi
 First we will look at the Initialization handler. This is the only handler in the framework that runs only once as soon as you begin simulation in LTLMoP. As shown in the system architecture diagram, this handler serves the purpose of populating the Project with shared data that will be used by other handlers, and starting any processes necessary, such as external calls to activate robots or simulators or to begin collecting data from a pose provider (such as Vicon).
 
 The skeleton initHandler looks as follows:
- 
- import sys, time\n\n
+ <code>
+ import sys, time
  
  class initHandler:
      def __init__(self, proj, calib=False):
@@ -40,7 +40,7 @@ The skeleton initHandler looks as follows:
          # TODO: Return a dictionary of any objects that will need to be shared with
          # other handlers
          return {}
-
+</code>
 For example, the CKBot Simulator initialization handler has the following shared information under '''getSharedData()'''.
 
  return {'Simulator': self.simulator}
