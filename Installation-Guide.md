@@ -1,4 +1,3 @@
-
 LTLMoP is supported on Linux (developed mainly on Ubuntu), Mac OS X (developed mainly on 10.8.x), and Windows (developed mainly on Win7). 
 
 Dependencies (Required)
@@ -12,7 +11,7 @@ This section lists the bare-minimum software that must be installed for LTLMoP t
 
   The JDK is necessary to compile the synthesis subsystem.
 
-  (Note: you may need to manually add the JDK `bin/` folder to your system path.  On Windows, this can be done from the command-line using the command `setx PATH=%PATH%;C:\Program Files\Java\jdkXXXX\bin /m` where XXXX is the JDK version number.  Otherwise, see [this page](http://java.com/en/download/help/path.xml) for more information.)
+  (Note: you may need to manually add the JDK `bin/` folder to your system path.  On Windows, this can be done from the command-line using the command `setx PATH "%PATH%;C:\Program Files\Java\jdkXXXX\bin"` where XXXX is the JDK version number.  Otherwise, see [this page](http://java.com/en/download/help/path.xml) for more information.)
 
 - **Python 2.6+ and libraries**
   
