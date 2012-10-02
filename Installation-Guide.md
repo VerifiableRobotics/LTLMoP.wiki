@@ -1,0 +1,73 @@
+
+LTLMoP is supported on Linux (developed mainly on Ubuntu), Mac OS X (developed mainly on 10.8.x), and Windows (developed mainly on Win7). 
+
+Dependencies (Required)
+-----------------------
+
+This section lists the bare-minimum software that must be installed for LTLMoP to run.
+
+- **A Java Runtime Environment (JRE) and Java Development Kit (JDK)**
+
+  This may already be installed on your computer; otherwise, see the [Java SE Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html).  
+
+  The JDK is necessary to compile the synthesis subsystem.
+
+  (Note: you may need to manually add the JDK `bin/` folder to your system path.  On Windows, this can be done from the command-line using the command `setx PATH=%PATH%;C:\Program Files\Java\jdkXXXX\bin /m` where XXXX is the JDK version number.  Otherwise, see [this page](http://java.com/en/download/help/path.xml) for more information.)
+
+- **Python 2.6+ and libraries**
+  
+  Most versions of Linux come with Python. Packages can be installed ***************TODO**************
+
+  For Windows (both 32- and 64-bit), you can use the [official Python installer](http://www.python.org/download/releases/2.7.3/) along with [this repository of library binaries](http://www.lfd.uci.edu/~gohlke/pythonlibs/) (be sure to choose the packages for your version and architecture of Python).  Alternatively, for 32-bit Windows, the [Python(x,y) package](http://code.google.com/p/pythonxy/wiki/Downloads#Current_release) is a fairly convenient way to install everything at once (though you may want to disable installation of large unrelated packages like Eclipse).
+
+  For Mac OS X, [MacPorts](http://www.macports.org/install.php) is recommended (though only for users comfortable with the command-line).  Once MacPorts is installed, you can just run `sudo port install python27 py27-numpy py27-polygon py27-scipy py27-wxpython-devel`.
+
+  Regardless of your platform, please make sure the following packages are installed:
+    - **wxPython** (A cross-platform GUI library)
+    - **NumPy** and **SciPy** (Libraries that provide matrix operations and optimization routines)
+    - **Polygon** (For decomposition and other polygon operations)
+
+￼￼￼￼￼￼￼￼￼￼Other Dependencies (Optional)
+-----------------------------
+
+This section lists other packages that can be used for extended functionality.
+
+- If you will want to be able to view automata as PDFs: install [Graphviz](http://www.graphviz.org/Download..php).
+- If you want to use the ODE simulator (*tested only on Windows and Ubuntu*): 
+    - Install pygame, PyOpenGL, and PyODE (see the previous section for library sources)
+    - Install the Open Dynamics Engine (ODE):
+        - Get version 0.8 (*no later versions!*).
+        - If you are installing ODE on Windows, you should download the [source package](http://sourceforge.net/projects/opende/files/), then navigate to the build directory which is populated with different versions of Visual Studio solution folders named vs200X. Open one of these solutions in Visual Studio and build the solution there. This will install ODE on your system.
+
+Getting LTLMoP
+--------------
+
+Download an [up-to-date copy of the LTLMoP development branch](https://github.com/LTLMoP/LTLMoP/zipball/development) (.zip) from GitHub.  (Alternatively, Git users can clone the repository by running `git clone https://github.com/LTLMoP/LTLMoP.git`)
+
+Extract the contents of the LTLMoP zip file to the desired install directory.
+
+(Note: On Windows, due to write permissions, LTLMoP does not behave well when installed to the `Program Files` directory.  The recommended install directory is `C:\LTLMoP`.)
+￼￼￼￼￼
+Compiling the Synthesis Subsystem (JTLV/GROne)
+----------------------------------------------
+
+This only needs to be done once (unless you upgrade your copy of LTLMoP, in which case you should be sure to do this again!)
+
+- Navigate to the directory `(LTLMoP install dir)/src/etc/jtlv/`
+- Run the `build.sh` script, either by double-clicking it or typing `sh build.sh` at the command prompt.
+- If the script succeeds, it will exit with no output and the `GROne/` directory will contain several `.class` files.
+
+(Note: If you have trouble running the build script, see the instructions in `(LTLMoP install dir)/src/etc/jtlv/JTLV_INSTRUCTIONS`.  Don't forget that the JDK needs to be in your path (see the Dependencies section); if you can't run `javac` successfully from the command-line, the build process will not succeed.)
+
+Addendum: Setting Up a LTLMoP Development Environment
+-----------------------------------------------------
+
+- LTLMoP uses Git for version tracking.  Make sure it is installed on your system (Windows: get [Git for Windows](http://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git), OS X: run `sudo port install git-core`, Ubuntu: *********TODO********).
+- Download and run [this install script](https://raw.github.com/LTLMoP/LTLMoP/development/dist/LTLMoP_GitHub_Setup.py) to help you get set up with a fork of LTLMoP on GitHub and check it out onto your computer.
+- You may want to install [wxGlade](http://sourceforge.net/projects/wxglade/), which is used for developing the LTLMoP GUIs.
+
+
+Special warning for users of the Aldebaran Nao
+----------------------------------------------
+- As of Oct. 2012, the Windows Naoqi SDK only supports 32-bit Python installations.
+- As of Oct. 2012, the OS X Naoqi SDK seems to only work with the version of Python shipped with OS X (10.8).  Copying the libraries necessary for LTLMoP from your MacPorts installation to the OS X Python installation directory seems to work okay, despite being kind of scary.
