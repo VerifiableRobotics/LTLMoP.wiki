@@ -15,7 +15,7 @@ This section lists the bare-minimum software that must be installed for LTLMoP t
 
 - **Python 2.6+ and libraries**
   
-  Most versions of Linux come with Python. Packages can be installed ***************TODO**************
+  Most versions of Linux come with Python. Packages can be installed using Synaptic Package Manager (Synaptic Package Manager can be installed with Ubuntu Software Center). python-numpy, python-scipy and wx-python, java JRE and java JDK can then be installed with Synaptic. Polygon library for python can be installed using the installer from the official website.
 
   For Windows (both 32- and 64-bit), you can use the [official Python installer](http://www.python.org/download/releases/2.7.3/) along with [this repository of library binaries](http://www.lfd.uci.edu/~gohlke/pythonlibs/) (be sure to choose the packages for your version and architecture of Python).  Alternatively, for 32-bit Windows, the [Python(x,y) package](http://code.google.com/p/pythonxy/wiki/Downloads#Current_release) is a fairly convenient way to install everything at once (though you may want to disable installation of large unrelated packages like Eclipse).
 
