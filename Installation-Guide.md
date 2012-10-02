@@ -7,7 +7,7 @@ This section lists the bare-minimum software that must be installed for LTLMoP t
 
 - **A Java Runtime Environment (JRE) and Java Development Kit (JDK)**
 
-  This may already be installed on your computer; otherwise, see the [Java SE Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html).  
+  This may already be installed on your computer; otherwise, see the [Java SE Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or your package manager (e.g. Synaptic on Ubuntu).  
 
   The JDK is necessary to compile the synthesis subsystem.
 
@@ -15,7 +15,7 @@ This section lists the bare-minimum software that must be installed for LTLMoP t
 
 - **Python 2.6+ and libraries**
   
-  Most versions of Linux come with Python. Packages can be installed using Synaptic Package Manager (Synaptic Package Manager can be installed with Ubuntu Software Center). python-numpy, python-scipy and wx-python, java JRE and java JDK can then be installed with Synaptic. Polygon library for python can be installed using the installer from the official website.
+  Most versions of Linux come with Python. Packages can be installed using Synaptic Package Manager (which itself can be installed with Ubuntu Software Center). python-numpy, python-scipy and wx-python can then be installed with Synaptic. The Polygon library for Python can be installed using the installer from the [official website](https://github.com/jraedler/Polygon2/downloads).
 
   For Windows (both 32- and 64-bit), you can use the [official Python installer](http://www.python.org/download/releases/2.7.3/) along with [this repository of library binaries](http://www.lfd.uci.edu/~gohlke/pythonlibs/) (be sure to choose the packages for your version and architecture of Python).  Alternatively, for 32-bit Windows, the [Python(x,y) package](http://code.google.com/p/pythonxy/wiki/Downloads#Current_release) is a fairly convenient way to install everything at once (though you may want to disable installation of large unrelated packages like Eclipse).
 
@@ -61,7 +61,7 @@ This only needs to be done once (unless you upgrade your copy of LTLMoP, in whic
 Addendum: Setting Up a LTLMoP Development Environment
 -----------------------------------------------------
 
-- LTLMoP uses Git for version tracking.  Make sure it is installed on your system (Windows: get [Git for Windows](http://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git), OS X: run `sudo port install git-core`, Ubuntu: *********TODO********).
+- LTLMoP uses Git for version tracking.  Make sure it is installed on your system (Windows: get [Git for Windows](http://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git), OS X: run `sudo port install git-core`, Ubuntu: install the `git` Synaptic package).
 - Download and run [this install script](https://raw.github.com/LTLMoP/LTLMoP/development/dist/LTLMoP_GitHub_Setup.py) to help you get set up with a fork of LTLMoP on GitHub and check it out onto your computer.
 - You may want to install [wxGlade](http://sourceforge.net/projects/wxglade/), which is used for developing the LTLMoP GUIs.
 
