@@ -66,6 +66,18 @@ Addendum: Setting Up a LTLMoP Development Environment
 - You may want to install [wxGlade](http://sourceforge.net/projects/wxglade/), which is used for developing the LTLMoP GUIs.
 
 
+Platform-specific Notes
+-----------------------
+- To get crisp text rendering on Retina Macs, you need to use wxPython >= 2.9 (on MacPorts this may mean you need to use the `py27-wxpython-devel` package) and you need to add the following lines to `Info.plist` inside the `Python.app` package (e.g. `/opt/local/Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app/Contents/Info.plist`):
+
+```
+  <key>NSPrincipalClass</key>
+  <string>NSApplication</string>
+```
+
+Note: This trick is from [this page on the wxWidgets Wiki](http://wiki.wxwidgets.org/WxMac-specific_topics#Retina_display_support).
+
+
 Special warning for users of the Aldebaran Nao
 ----------------------------------------------
 - As of Oct. 2012, the Windows Naoqi SDK only supports 32-bit Python installations.
