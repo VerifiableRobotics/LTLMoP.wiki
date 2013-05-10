@@ -32,6 +32,8 @@ This section lists the bare-minimum software that must be installed for LTLMoP t
 This section lists other packages that can be used for extended functionality.
 
 - If you will want to be able to view automata as PDFs: install [Graphviz](http://www.graphviz.org/Download..php).
+- To perform unrealizable core-finding, LTLMoP currently requires [PicoSAT](http://fmv.jku.at/picosat/) to be installed into an appropriate subdirectory of ``src/lib/cores``, e.g. ``src/lib/cores/picosat-954``.  See also [Tips for compiling PicoSAT on Windows](https://gist.github.com/ConstantineLignos/4601835).
+- To use [OMPL](http://ompl.kavrakilab.org/) for motion planning, you will need to install it.
 - If you want to use the ODE simulator (*tested only on Windows and Ubuntu*): 
     - Install pygame, PyOpenGL, and PyODE (see the previous section for library sources)
     - Install the Open Dynamics Engine (ODE):
