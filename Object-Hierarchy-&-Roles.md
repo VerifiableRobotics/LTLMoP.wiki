@@ -1,5 +1,5 @@
 ## Project
-* Corresponds to, at the least, a `.spec` file and a `configs` subfolder
+* Corresponds to, at the least, a `.spec` file and a `configs/` subfolder
 * Contains:
     * Specification 
     * Reference to Map (and mapping from decomposed regions to original)
@@ -20,6 +20,16 @@
 
 ### Handlers
 
+Folder structure:
+
+* `lib/handlers`
+    * `robot1`
+    * `robot2`
+    * `shared`
+        * `pose`
+        * `motionControl`
+        * ...
+
 Classes and subclasses:
 
 * Handler
@@ -36,15 +46,19 @@ Classes and subclasses:
         * needs to specify what type(s) of command it expects to receive
 
 ### Configuration
-Each has __str__() function for saving to file (except maybe multiline ones?)
+Defined in hsubConfigObjects.py to keep things separated.
+
+Each has `__str__()` function for saving to file (except maybe multiline ones?)
 
 Hierarchy (generally, top to bottom):
 * ExperimentConfig
     * Information necessary to run in a specific experimental setup
-    * Corresponds to a `.config` file in the `configs` subdirectory of a Project
+    * Corresponds to a `.config` file in the `configs/` subdirectory of a Project
     * Contains:
         * One or more RobotConfigs
-        * Mapping from proposition names to collection (Boolean formula?) of ParametrizedHandlerMethods
+        * Path to `.config` file, or `None`
+        * Mapping from proposition names to collection (Boolean formula?) of HandlerConfigs
+
 * RobotConfig
     * Information about a robot involved in the experiment
     * Contains:
@@ -52,36 +66,36 @@ Hierarchy (generally, top to bottom):
         * Robot type
         * One or more HandlerConfigs
 
-* HandlerDescriptor
-    1. Load from handler module, fill with defaults from comments
-    2. Override method params with any defaults from `.robot` file
-    3. Override method params with any defaults from `.config`
-
-* MethodDescriptor
-* HandlerMethod
+* HandlerConfig
+    * Three possible states (no need to explicitly track; evident from storage location)
+        1. Load from handler module, fill with defaults from comments (`hsub.handlerConfigs[handler_type][robot_type]` where `handler_type` is a handler class and `robot_type` is a robot type (string) or `"shared"`).  Warn if type does not match folder name, but don't halt.
+        2. Override method params with any defaults from `.robot` file (`hsub.robotConfigs[robot_type].handlerConfigs[handler_type]`)
+        3. Override method params with any defaults from `.config` (`hsub.experimentConfigs[exp_cfg_name].robots[robot_name].handlerConfigs[handler_type]`)
+    * Contains one or more ParametrizedHandlerMethods
     * If initialized for execution, contains reference to instantiated Handler object
-* ParametrizedHandlerMethod (subclass of HandlerMethod)
+
+* HandlerMethodConfig
     * Contains one or more HandlerMethodParameters
-* HandlerMethodParameter
+    * initialize()
+    * If initialized for execution, contains reference to function object and exports a call(value) function
+
+* MethodParameterConfig
     * An argument to a handler method
     * Contains name, description, type, value, and default as determined by performing introspection on the individual handler modules
 
-
-
-....
-* Parsers
-    1. HandlerParser
-        * Input: handler folder path
-        * Main Method: loadHandler(to HandlerObj)
-    1. RobotParser
-        * Input: handler folder path
-        * Main Method: loadRobot (to RobotObj)
-    1. ConfigParser
-        * Input: handler folder path, config folder path
-        * Main Method: loadConfig (to ConfigObj)
 * HandlerSubsystem
-        * Input: proj? Executor? 
-        * Main Method: construct compiled runtimeStr for each handler, instantiate all handlers, string2Method for configEditor(?)
+    * Input: proj (for config file path, prop names, map, etc.) 
+    * Main Method: construct compiled runtimeStr for each handler, instantiate all handlers, string2Method for configEditor(?)
+    * prop_mapping maps from prop names to ParametrizedHandlerMethod
+    * Public methods:
+        * setExecutionContext(executor_obj)
+        * initializeHandlers()
+        * getSensorValue(sensor_name)
+        * setActuatorValue(actuator_name)
+        * doMotion(destination_region, robot_name=None)
+        * onProjUpdated()
+        * onMapUpdated()
+        * getHandlerObject("handler_type")
 
 
 
