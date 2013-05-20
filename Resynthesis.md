@@ -13,8 +13,8 @@
 * Changes:
 
 ### Online Trajectory Optimization (?)
-* Trigger:
-* Changes:
+* Trigger: Current environment input is not in a list/dict (simple) Current goal order changed from previous ones (advance)
+* Changes:spec (ltl file)
 
 ## Approach
 
