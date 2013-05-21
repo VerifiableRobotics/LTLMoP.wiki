@@ -9,8 +9,8 @@
 * Changes: specification
 
 ### Runtime Verification/Robustness
-* Trigger:
-* Changes:
+* Trigger: violation of environment assumptions 
+* Changes: The env safety and/or liveness assumptions of the specification
 
 ### Online Trajectory Optimization (?)
 * Trigger: a) Current environment input changes to one that has not been seen before (simple) or b) Current goal order changed from previous ones (advance)
