@@ -33,6 +33,8 @@ Folder structure:
 Classes and subclasses:
 
 * Handler
+  
+  All following handlers are a subclass of the Handler object, which takes a reference of the LTLMoPExecutor object when instantiated. 
     * InitHandler: perform any pre-experiment initialization 
     * SensorHandler: handle connection to sensors and abstraction (continuous sensor value -> discretized value over proposition(s))
     * ActuatorHandler: handle connection to actuators and abstraction (discretized actuator value -> continuous action)
