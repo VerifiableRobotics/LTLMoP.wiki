@@ -1,0 +1,1 @@
+![LTLMoP overview diagram](http://ltlmop.github.com/wiki-images/LTLMoP Overview.linked.svg)
