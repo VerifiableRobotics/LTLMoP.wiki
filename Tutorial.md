@@ -9,6 +9,8 @@ Once the GUI popped up, go to File > Save and give your project a name. We advis
 
 ![](https://photos-4.dropbox.com/t/0/AABLDkrrwuBvfoGWnzCkqEikvR3IUghi8gi_x35xwoK_Cg/12/24693982/png/32x32/3/_/1/2/saveProject.png/bVNEBahp0sZFoV5kyCaWdiRk4yIjTuuI_CB4wo0il3I?size=1024x768)
 
+![](https://photos-6.dropbox.com/t/0/AABHremw_PN9psbHkodXMgvzJrEHl47mMMw3SUzCeAr6Sw/12/24693982/png/32x32/3/_/1/2/saveProjectName.PNG/jN4cIUCGxzLsB-U-gvHTAo7IVepPWj6aVw_8usAgLYY?size=1024x768)
+
 -Java SE Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
  
