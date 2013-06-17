@@ -17,12 +17,18 @@ Now we can create the map for our mission. Click the "Edit Regions..." button on
 ![](https://photos-4.dropbox.com/t/0/AADk4miWwtQatoxSXEzxqvGcUMBJ25bHYvXo62hDhZHA_Q/12/24693982/png/32x32/3/_/1/2/editRegion.png/Gc0tYPK5ujnO15aLQ081C9X-LdtBwrZnc40j23FPhaw?size=1024x768)
 
 Here is the description of the tools on the left:
-1. ![](src/images/selectIcon.bmp): allows you to select objects in your map
+
+1. ![](src/images/selectIcon.bmp): allows you to select objects in your map.
+
 2. rectangle: draw a rectangle by clicking two points.
-2. polygon: create a polygon with multiple points. Click on the starting point to close the polygon
-3. point addition: add a point to rectangles or polygons in your map. Click on the edge of the object that you want to add a point.
-4. point removal: remove a point to rectangles or polygons in your map. Click on the point you want to remove on the object.
-4. add calibration point: This is required in case of using a physical robot. Please add three of them to the map. It will be better if the distance among them are as far as possible. 
+
+3. polygon: create a polygon with multiple points. Click on the starting point to close the polygon
+
+4. point addition: add a point to rectangles or polygons in your map. Click on the edge of the object that you want to add a point.
+
+5. point removal: remove a point to rectangles or polygons in your map. Click on the point you want to remove on the object.
+
+6. add calibration point: This is required in case of using a physical robot. Please add three of them to the map. It will be better if the distance among them are as far as possible. 
 
 
 
