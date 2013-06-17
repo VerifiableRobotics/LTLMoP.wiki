@@ -1,6 +1,6 @@
 **Editing in progress**
 
-To start LTLMoP, open cmd on Windows or terminal on Linus and Mac. Go to the LTLMoP/src directory. Start LTLMoP by running `python specEditor.py`.
+Before you start using LTLMoP, please make sure you have installed all the dependencies [here](https://github.com/LTLMoP/LTLMoP/wiki/Installation-Guide). To start LTLMoP, open cmd on Windows or terminal on Linus and Mac. Go to the LTLMoP/src directory. Start LTLMoP by running `python specEditor.py`.
 
 
 Start a new project
@@ -10,6 +10,13 @@ Once the GUI popped up, go to File > Save and give your project a name. We advis
 ![](https://photos-4.dropbox.com/t/0/AABLDkrrwuBvfoGWnzCkqEikvR3IUghi8gi_x35xwoK_Cg/12/24693982/png/32x32/3/_/1/2/saveProject.png/bVNEBahp0sZFoV5kyCaWdiRk4yIjTuuI_CB4wo0il3I?size=1024x768)
 
 ![](https://photos-6.dropbox.com/t/0/AABHremw_PN9psbHkodXMgvzJrEHl47mMMw3SUzCeAr6Sw/12/24693982/png/32x32/3/_/1/2/saveProjectName.PNG/jN4cIUCGxzLsB-U-gvHTAo7IVepPWj6aVw_8usAgLYY?size=1024x768)
+
+Create a Map
+-----------------------
+Now we can create the map for our mission. Click the 'Edit Regions...' button on the right and a new GUI will pop up.
+![](https://photos-4.dropbox.com/t/0/AADk4miWwtQatoxSXEzxqvGcUMBJ25bHYvXo62hDhZHA_Q/12/24693982/png/32x32/3/_/1/2/editRegion.png/Gc0tYPK5ujnO15aLQ081C9X-LdtBwrZnc40j23FPhaw?size=1024x768)
+
+
 
 -Java SE Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
