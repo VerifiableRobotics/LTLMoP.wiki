@@ -5,9 +5,9 @@ To start LTLMoP, open cmd on Windows or terminal on Linus and Mac. Go to the LTL
 
 Start a new project
 -----------------------
-Go to File > Save and give your project a name. We advise you to start a new folder and save your project there. Here our project will be called tutorial.spec.
+Once the GUI popped up, go to File > Save and give your project a name. We advise you to start a new folder and save your project there. Here our project will be called tutorial.spec and saved inside LTLMoP > src > examples > tutorial folder.
 
-![](http://ltlmop.github.io/moplogo.png)
+![](https://photos-4.dropbox.com/t/0/AABLDkrrwuBvfoGWnzCkqEikvR3IUghi8gi_x35xwoK_Cg/12/24693982/png/32x32/3/_/1/2/saveProject.png/bVNEBahp0sZFoV5kyCaWdiRk4yIjTuuI_CB4wo0il3I?size=1024x768)
 
 -Java SE Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
