@@ -30,7 +30,21 @@ Here is the description of the tools on the left:
 
 6. add calibration point: This is required in case of using a physical robot. Please add three of them to the map. It will be better if the distance among them are as far as possible. 
 
+Please make sure to add 3 calibration points.
 
+Write your own specification
+-------------------------------------
+
+Please refer to the grammar of structured English here. 
+
+
+Configure a robot
+-------------------------------------
+Please see the options for robots here (add a page for robots? ). Here we use basicSim, a simulated point robot. 
+
+Compile the specification
+-------------------------------------
+Once a robot is chosen, go to and compile the specification.
 
 -Java SE Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
