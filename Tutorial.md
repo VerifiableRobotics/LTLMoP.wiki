@@ -5,7 +5,7 @@ Before you start using LTLMoP, please make sure you have installed all the depen
 
 Start a new project
 -----------------------
-Once the GUI popped up, go to File > Save and give your project a name. We advise you to start a new folder and save your project there. Here our project will be called tutorial.spec and saved inside LTLMoP > src > examples > tutorial folder.
+Once the LTLMoP GUI popped up, go to File > Save and give your project a name. We advise you to start a new folder and save your project there. Here our project will be called tutorial.spec and saved inside LTLMoP > src > examples > tutorial folder.
 
 ![](https://photos-4.dropbox.com/t/0/AABLDkrrwuBvfoGWnzCkqEikvR3IUghi8gi_x35xwoK_Cg/12/24693982/png/32x32/3/_/1/2/saveProject.png/bVNEBahp0sZFoV5kyCaWdiRk4yIjTuuI_CB4wo0il3I?size=1024x768)
 
@@ -13,8 +13,11 @@ Once the GUI popped up, go to File > Save and give your project a name. We advis
 
 Create a Map
 -----------------------
-Now we can create the map for our mission. Click the 'Edit Regions...' button on the right and a new GUI will pop up.
+Now we can create the map for our mission. Click the "Edit Regions..." button on the right and a new GUI will pop up.
 ![](https://photos-4.dropbox.com/t/0/AADk4miWwtQatoxSXEzxqvGcUMBJ25bHYvXo62hDhZHA_Q/12/24693982/png/32x32/3/_/1/2/editRegion.png/Gc0tYPK5ujnO15aLQ081C9X-LdtBwrZnc40j23FPhaw?size=1024x768)
+
+Here is the description of the tools on the left:
+1. ![](images/selectIcon.bmp):
 
 
 
