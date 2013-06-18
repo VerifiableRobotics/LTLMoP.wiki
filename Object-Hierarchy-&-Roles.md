@@ -70,7 +70,7 @@ Hierarchy (generally, top to bottom):
 
 * HandlerConfig
     * Three possible states (no need to explicitly track; evident from storage location)
-        1. Load from handler module, fill with defaults from comments (`hsub.handlerConfigs[handler_type][robot_type]` where `handler_type` is a handler class and `robot_type` is a robot type (string) or `"shared"`).  Warn if type does not match folder name, but don't halt.
+        1. Load from handler module, fill with defaults from comments (`hsub.handlerConfigs[robot_type][handler_type]` where `handler_type` is a handler class and `robot_type` is a robot type (string) or `"shared"`).  Warn if type does not match folder name, but don't halt.
         2. Override method params with any defaults from `.robot` file (`hsub.robotConfigs[robot_type].handlerConfigs[handler_type]`)
         3. Override method params with any defaults from `.config` (`hsub.experimentConfigs[exp_cfg_name].robots[robot_name].handlerConfigs[handler_type]`)
     * Contains one or more ParametrizedHandlerMethods
