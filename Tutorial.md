@@ -2,7 +2,7 @@
 
 Before you start using LTLMoP, please make sure you have installed all the dependencies [here](https://github.com/LTLMoP/LTLMoP/wiki/Installation-Guide). To start LTLMoP, open cmd on Windows or terminal on Linus and Mac. Go to the LTLMoP/src directory. Start LTLMoP by running `python specEditor.py`.
 
-
+![](https://github.com/LTLMoP/ltlmop.github.com/blob/master/wiki-images/LTLMoP%20Overview.linked.svg)
 Start a new project
 -----------------------
 Once the LTLMoP GUI popped up, go to File > Save and give your project a name. We advise you to start a new folder and save your project there. Here our project will be called tutorial.spec and saved inside LTLMoP > src > examples > tutorial folder.
