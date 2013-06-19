@@ -1,6 +1,6 @@
 **Editing in progress**
 == Overview==
-Before you start using LTLMoP, please make sure you have installed all the dependencies [here](https://github.com/LTLMoP/LTLMoP/wiki/Installation-Guide). To start LTLMoP, open cmd on Windows or terminal on Linus and Mac. Go to the LTLMoP/src directory. Start LTLMoP by running <pre>python specEditor.py</pre>
+Before you start using LTLMoP, please make sure you have installed all the dependencies [[here|https://github.com/LTLMoP/LTLMoP/wiki/Installation-Guide]]. To start LTLMoP, open cmd on Windows or terminal on Linus and Mac. Go to the LTLMoP/src directory. Start LTLMoP by running <pre>python specEditor.py</pre>
 
 Once the LTLMoP GUI popped up, go to File > Save and give your project a name. We advise you to start a new folder and save your project there. Here our project will be called tutorial.spec and saved inside LTLMoP > src > examples > tutorial folder.
 
@@ -8,22 +8,22 @@ Once the LTLMoP GUI popped up, go to File > Save and give your project a name. W
 <center>[[http://ltlmop.github.io/wiki-images/tutorial/saveProjectNaming.png]]</center>
 
 == Create a Map ==
-Now we can create the map for our mission. Click the "Edit Regions..." button on the right and a new GUI will pop up.
+Now we can create the map for our mission. Click the ''Edit Regions...'' button on the right and a new GUI will pop up.
 <center>[[http://ltlmop.github.io/wiki-images/tutorial/editRegion.png]]</center>
 
 Here is the description of the tools on the left:
 
-[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/selectIcon.bmp]] : allows you to select objects in your map.
+[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/selectIcon.bmp]] : select objects in the editor.
 
-[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/rectIcon.bmp]] : draw a rectangle by clicking two points.
+[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/polyIcon.bmp]] : create a polygon with multiple points. Click on the starting point to close the polygon.
 
-[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/polyIcon.bmp]] : create a polygon with multiple points. Click on the starting point to close the polygon
+[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/rectIcon.bmp]] : draw a rectangle by clicking on two arbitrary points in the editor.
 
-[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/addPointIcon.bmp]] : add a point to rectangles or polygons in your map. Click on the edge of the object that you want to add a point.
+[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/addPointIcon.bmp]] : add a point(vertex) to rectangles or polygons in your map. Click on the edge of the object that you want to add a point.
 
-[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/delPointIcon.bmp]] : remove a point to rectangles or polygons in your map. Click on the point you want to remove on the object.
+[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/delPointIcon.bmp]] : remove a point(vertex) on rectangles or polygons in your map. Click on your selected point to remove a vertex on the object.
 
-[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/calibPointIcon.bmp]] : This is required in case of using a physical robot. Please add three of them to the map. It will be better if the distance among them are as far as possible.
+[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/calibPointIcon.bmp]] : add calibration points to your map. You are required to add at least three calibration points in case of using a physical robot or Gazebo robot simulator. These points should be as far as possible from each other.
 
 Here is an example of a map created. 
 
