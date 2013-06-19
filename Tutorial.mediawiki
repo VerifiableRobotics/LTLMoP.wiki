@@ -1,38 +1,40 @@
 **Editing in progress**
-
-Before you start using LTLMoP, please make sure you have installed all the dependencies [here](https://github.com/LTLMoP/LTLMoP/wiki/Installation-Guide). To start LTLMoP, open cmd on Windows or terminal on Linus and Mac. Go to the LTLMoP/src directory. Start LTLMoP by running <pre>python specEditor.py</pre>.
-
-<center>[[images/800px-Ltlarchitecture.png]]</center>
-<center>[[wiki-images/tutorial/saveProject.png|10px]]</center>
-
-![SpecCompiler: Parsing Overview](http://ltlmop.github.io/wiki-images/tutorial/saveProject.png)
+== Overview==
+Before you start using LTLMoP, please make sure you have installed all the dependencies [here](https://github.com/LTLMoP/LTLMoP/wiki/Installation-Guide). To start LTLMoP, open cmd on Windows or terminal on Linus and Mac. Go to the LTLMoP/src directory. Start LTLMoP by running <pre>python specEditor.py</pre>
 
 Once the LTLMoP GUI popped up, go to File > Save and give your project a name. We advise you to start a new folder and save your project there. Here our project will be called tutorial.spec and saved inside LTLMoP > src > examples > tutorial folder.
 
-<center>[[https://photos-4.dropbox.com/t/0/AABLDkrrwuBvfoGWnzCkqEikvR3IUghi8gi_x35xwoK_Cg/12/24693982/png/32x32/3/_/1/2/saveProject.png/bVNEBahp0sZFoV5kyCaWdiRk4yIjTuuI_CB4wo0il3I?size=1024x768]]</center>
+<center>[[http://ltlmop.github.io/wiki-images/tutorial/saveProject.png]]</center>
+<center>[[http://ltlmop.github.io/wiki-images/tutorial/saveProjectNaming.png]]</center>
 
-![](https://photos-6.dropbox.com/t/0/AABHremw_PN9psbHkodXMgvzJrEHl47mMMw3SUzCeAr6Sw/12/24693982/png/32x32/3/_/1/2/saveProjectName.PNG/jN4cIUCGxzLsB-U-gvHTAo7IVepPWj6aVw_8usAgLYY?size=1024x768)
-
-== Overview==
 == Create a Map ==
 Now we can create the map for our mission. Click the "Edit Regions..." button on the right and a new GUI will pop up.
-![](https://photos-4.dropbox.com/t/0/AADk4miWwtQatoxSXEzxqvGcUMBJ25bHYvXo62hDhZHA_Q/12/24693982/png/32x32/3/_/1/2/editRegion.png/Gc0tYPK5ujnO15aLQ081C9X-LdtBwrZnc40j23FPhaw?size=1024x768)
+<center>[[http://ltlmop.github.io/wiki-images/tutorial/editRegion.png]]</center>
 
 Here is the description of the tools on the left:
 
-1. ![](src/images/selectIcon.bmp): allows you to select objects in your map.
+[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/selectIcon.bmp]] : allows you to select objects in your map.
 
-2. rectangle: draw a rectangle by clicking two points.
+[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/rectIcon.bmp]] : draw a rectangle by clicking two points.
 
-3. polygon: create a polygon with multiple points. Click on the starting point to close the polygon
+[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/polyIcon.bmp]] : create a polygon with multiple points. Click on the starting point to close the polygon
 
-4. point addition: add a point to rectangles or polygons in your map. Click on the edge of the object that you want to add a point.
+[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/addPointIcon.bmp]] : add a point to rectangles or polygons in your map. Click on the edge of the object that you want to add a point.
 
-5. point removal: remove a point to rectangles or polygons in your map. Click on the point you want to remove on the object.
+[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/delPointIcon.bmp]] : remove a point to rectangles or polygons in your map. Click on the point you want to remove on the object.
 
-6. add calibration point: This is required in case of using a physical robot. Please add three of them to the map. It will be better if the distance among them are as far as possible. 
+[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/calibPointIcon.bmp]] : This is required in case of using a physical robot. Please add three of them to the map. It will be better if the distance among them are as far as possible.
 
-Please make sure to add 3 calibration points.
+Here is an example of a map created. 
+
+Note that:
+1. Please make sure all the regions are connected. If you see a red dotted line between two regions, this means the two regions are connected. 
+
+2. Obstacles could be added in the map. This is done by double clicking on a region intended to be an obstacle. Check the 'obstacle' box and save it. Double check that the region turns grey, indicating it is an obstacle. 
+
+3. A boundary is required for the map. This could be created using the polygon tool and goes around all the regions. Then rename the region as 'boundary'.
+
+4. Be sure to add 3 calibration points to your map.
 
 == Write your own specification ==
 
