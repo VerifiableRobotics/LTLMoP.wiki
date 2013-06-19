@@ -3,9 +3,9 @@
 Before you start using LTLMoP, please make sure you have installed all the dependencies [here](https://github.com/LTLMoP/LTLMoP/wiki/Installation-Guide). To start LTLMoP, open cmd on Windows or terminal on Linus and Mac. Go to the LTLMoP/src directory. Start LTLMoP by running <pre>python specEditor.py</pre>.
 
 <center>[[images/800px-Ltlarchitecture.png]]</center>
-<center>[[http://ltlmop.github.io/wiki-images/SpecCompiler%20parse.svg]]</center>
+<center>[[wiki-images/tutorial/saveProject.png|10px]]</center>
 
-![SpecCompiler: Parsing Overview](http://ltlmop.github.io/wiki-images/SpecCompiler%20parse.svg)
+![SpecCompiler: Parsing Overview](http://ltlmop.github.io/wiki-images/tutorial/saveProject.png)
 
 Once the LTLMoP GUI popped up, go to File > Save and give your project a name. We advise you to start a new folder and save your project there. Here our project will be called tutorial.spec and saved inside LTLMoP > src > examples > tutorial folder.
 
