@@ -36,7 +36,7 @@ Here is the description of the tools on the left:
 |Add calibration points to your map. You are required to add at least three calibration points in case of using a physical robot or Gazebo robot simulator. These points should be as far as possible from each other.
 |}
 
-Here is an example of a map created. 
+Here is an example of a map created. This region is located under '''LTLMoP > src > examples > hideandseek > hideandseek.regions'''.
 
 [[http://ltlmop.github.io/wiki-images/tutorial/hideandseekRegion.png]]
 
@@ -59,13 +59,61 @@ Note that:
 Once your are done, save the map and close the GUI.
 
 == Write your own specification ==
-Now we come back to the main GUI and start writing our specification. For documentation on how to write a specification, please download this [[file|https://github.com/LTLMoP/LTLMoP/raw/development/doc/grammar.pdf]].
-Please refer to the grammar of structured English here. 
+Now we come back to the main GUI and start writing our specification. For documentation on how to write a specification, please download this [[file|https://github.com/LTLMoP/LTLMoP/raw/development/doc/grammar.pdf]]. We will continue to use our current example hideandseek. Here is the specification of our example:
+<pre>
+### Overview ###
+# Start in the parking lot.  If you are a seeker, stay there and count until you hear a ready whistle.
+# Then search all the hiding spots until you find someone.  Once you've found someone, you are now a hider.
+# If you are a hider, go back to the parking lot and wait for counting to start.
+# Once that happens, go hide somewhere and whistle.
 
+### Initialization ###
+# Allow for the possibility of starting out with other players in view
+Environment starts with not hear_whistle and not hear_counting
+Robot starts in Parking
+# Robot can start as either seeker or hider
+Robot starts with not count and not whistle and not hide and not playing
+
+### Game start and end conditions ###
+playing is set on ((seeker and Parking and hear_whistle) or (not seeker and Parking and hear_counting)) and reset on (see_player)
+If you are not activating playing then go to Parking and stay there
+
+### Hider/seeker alternation ###
+seeker is toggled on end of playing
+
+### Seeking Behavior ###
+Do count if and only if you are activating seeker and you are not activating playing and you are in Parking
+
+group SeekingSpots is Classroom2, Office, Gym, Closet, Classroom1, between Tree and Wall
+If you are activating seeker and playing then visit all SeekingSpots
+
+### Hiding Behavior ###
+
+group HidingSpots is between Tree and Wall, Closet, Office
+If you are not activating seeker and you are activating playing then go to any HidingSpots
+Do hide if and only if you are not activating seeker and you are activating playing and you are in ((between Tree and Wall) or Closet or Office)
+
+If you were activating hide then stay there
+Do whistle if and only if start of hide
+
+# Make reactions to see_player immediate, not waiting for transition to next region
+#If end of playing then stay there
+
+### Talking ###
+Do say_imfound if and only if you were not activating seeker and end of playing
+Do say_foundyou if and only if you were activating seeker and end of playing
+Do say_hider if and only if you are not activating seeker and you are not activating playing and you are in Parking
+Do say_seeker if and only if you are activating seeker and you are not activating playing and you are in Parking
+
+# don't talk while walking
+If you were activating say_imfound or say_foundyou or say_hider or say_seeker then stay there
+</pre>
+
+and this is how it looks like in our specification editor. 
 
 == Configure a robot ==
 
-Please see the options for robots here (add a page for robots? ). Here we use basicSim, a simulated point robot. 
+Please see the options for robots here (add a page for robots? ). Here we use basicSim, a simulated point robot. All the sensors and actuators are simulated here just to simplify our case here. 
 
 == Compile the specification ==
 
