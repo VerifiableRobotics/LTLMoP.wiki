@@ -2,7 +2,7 @@
 
 Before you start using LTLMoP, please make sure you have installed all the dependencies [here](https://github.com/LTLMoP/LTLMoP/wiki/Installation-Guide). To start LTLMoP, open cmd on Windows or terminal on Linus and Mac. Go to the LTLMoP/src directory. Start LTLMoP by running `python specEditor.py`.
 
-![alt text](src/images/duplicate.bmp)
+<center>[[images/800px-Ltlarchitecture.png]]</center>
 -----------------------
 Once the LTLMoP GUI popped up, go to File > Save and give your project a name. We advise you to start a new folder and save your project there. Here our project will be called tutorial.spec and saved inside LTLMoP > src > examples > tutorial folder.
 
@@ -10,7 +10,7 @@ Once the LTLMoP GUI popped up, go to File > Save and give your project a name. W
 
 ![](https://photos-6.dropbox.com/t/0/AABHremw_PN9psbHkodXMgvzJrEHl47mMMw3SUzCeAr6Sw/12/24693982/png/32x32/3/_/1/2/saveProjectName.PNG/jN4cIUCGxzLsB-U-gvHTAo7IVepPWj6aVw_8usAgLYY?size=1024x768)
 
-Create a Map
+== Create a Map ==
 -----------------------
 Now we can create the map for our mission. Click the "Edit Regions..." button on the right and a new GUI will pop up.
 ![](https://photos-4.dropbox.com/t/0/AADk4miWwtQatoxSXEzxqvGcUMBJ25bHYvXo62hDhZHA_Q/12/24693982/png/32x32/3/_/1/2/editRegion.png/Gc0tYPK5ujnO15aLQ081C9X-LdtBwrZnc40j23FPhaw?size=1024x768)
@@ -31,17 +31,17 @@ Here is the description of the tools on the left:
 
 Please make sure to add 3 calibration points.
 
-Write your own specification
+== Write your own specification ==
 -------------------------------------
 
 Please refer to the grammar of structured English here. 
 
 
-Configure a robot
+== Configure a robot ==
 -------------------------------------
 Please see the options for robots here (add a page for robots? ). Here we use basicSim, a simulated point robot. 
 
-Compile the specification
+== Compile the specification ==
 -------------------------------------
 Once a robot is chosen, go to and compile the specification.
 
