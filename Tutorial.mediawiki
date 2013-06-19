@@ -13,17 +13,28 @@ Now we can create the map for our mission. Click the ''Edit Regions...'' button 
 
 Here is the description of the tools on the left:
 
-[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/selectIcon.bmp]] : select objects in the editor.
-
-[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/polyIcon.bmp]] : create a polygon with multiple points. Click on the starting point to close the polygon.
-
-[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/rectIcon.bmp]] : draw a rectangle by clicking on two arbitrary points in the editor.
-
-[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/addPointIcon.bmp]] : add a point(vertex) to rectangles or polygons in your map. Click on the edge of the object that you want to add a point.
-
-[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/delPointIcon.bmp]] : remove a point(vertex) on rectangles or polygons in your map. Click on your selected point to remove a vertex on the object.
-
-[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/calibPointIcon.bmp]] : add calibration points to your map. You are required to add at least three calibration points in case of using a physical robot or Gazebo robot simulator. These points should be as far as possible from each other.
+{|
+|Tools
+|Description
+|-
+|[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/selectIcon.bmp]]
+|Select objects in the editor.
+|-
+|[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/polyIcon.bmp]]
+|Create a polygon with multiple points. Click on the starting point to close the polygon.
+|-
+|[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/rectIcon.bmp]]
+|Draw a rectangle by clicking on two arbitrary points in the editor. 
+|-
+|[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/addPointIcon.bmp]]
+|Add a point(vertex) to rectangles or polygons in your map. Click on the edge of the object that you want to add a point.
+|-
+|[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/delPointIcon.bmp]]
+|Remove a point(vertex) on rectangles or polygons in your map. Click on your selected point to remove a vertex on the object.
+|-
+|[[http://ltlmop.github.io/wiki-images/tutorial/regionEditorIcons/calibPointIcon.bmp]]
+|Add calibration points to your map. You are required to add at least three calibration points in case of using a physical robot or Gazebo robot simulator. These points should be as far as possible from each other.
+|}
 
 Here is an example of a map created. 
 
