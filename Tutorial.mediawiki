@@ -56,8 +56,10 @@ Note that:
 
 [[http://ltlmop.github.io/wiki-images/tutorial/calibrationPoints.png]]
 
-== Write your own specification ==
+Once your are done, save the map and close the GUI.
 
+== Write your own specification ==
+Now we come back to the main GUI and start writing our specification. For documentation on how to write a specification, please download this [[file|https://github.com/LTLMoP/LTLMoP/raw/development/doc/grammar.pdf]].
 Please refer to the grammar of structured English here. 
 
 
