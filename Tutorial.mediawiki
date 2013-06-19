@@ -1,5 +1,8 @@
 **Editing in progress**
 == Overview==
+In order to run LTLMoP, you will need a map and a specification. The following tutorial will show you how to create a map and an specfication. From there, you can choose your robot and run your experiment. 
+
+== Start LTLMoP and save a new project ==
 Before you start using LTLMoP, please make sure you have installed all the dependencies [[here|https://github.com/LTLMoP/LTLMoP/wiki/Installation-Guide]]. To start LTLMoP, open cmd on Windows or terminal on Linus and Mac. Go to the LTLMoP/src directory. Start LTLMoP by running <pre>python specEditor.py</pre>
 
 Once the LTLMoP GUI popped up, go to File > Save and give your project a name. We advise you to start a new folder and save your project there. Here our project will be called tutorial.spec and saved inside '''LTLMoP > src > examples > tutorial '''folder.
