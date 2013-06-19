@@ -54,6 +54,8 @@ Note that:
 
 4. Be sure to add 3 calibration points to your map.
 
+[[http://ltlmop.github.io/wiki-images/tutorial/calibrationPoints.png]]
+
 == Write your own specification ==
 
 Please refer to the grammar of structured English here. 
