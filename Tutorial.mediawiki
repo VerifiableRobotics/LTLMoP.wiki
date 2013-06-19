@@ -2,7 +2,7 @@
 == Overview==
 Before you start using LTLMoP, please make sure you have installed all the dependencies [[here|https://github.com/LTLMoP/LTLMoP/wiki/Installation-Guide]]. To start LTLMoP, open cmd on Windows or terminal on Linus and Mac. Go to the LTLMoP/src directory. Start LTLMoP by running <pre>python specEditor.py</pre>
 
-Once the LTLMoP GUI popped up, go to File > Save and give your project a name. We advise you to start a new folder and save your project there. Here our project will be called tutorial.spec and saved inside LTLMoP > src > examples > tutorial folder.
+Once the LTLMoP GUI popped up, go to File > Save and give your project a name. We advise you to start a new folder and save your project there. Here our project will be called tutorial.spec and saved inside '''LTLMoP > src > examples > tutorial '''folder.
 
 <center>[[http://ltlmop.github.io/wiki-images/tutorial/saveProject.png]]</center>
 <center>[[http://ltlmop.github.io/wiki-images/tutorial/saveProjectNaming.png]]</center>
@@ -38,12 +38,19 @@ Here is the description of the tools on the left:
 
 Here is an example of a map created. 
 
+[[http://ltlmop.github.io/wiki-images/tutorial/hideandseekRegion.png]]
+
 Note that:
-1. Please make sure all the regions are connected. If you see a red dotted line between two regions, this means the two regions are connected. 
 
-2. Obstacles could be added in the map. This is done by double clicking on a region intended to be an obstacle. Check the 'obstacle' box and save it. Double check that the region turns grey, indicating it is an obstacle. 
+1. Please make sure all the regions are connected. If you see a red dotted line between two regions, this means the two regions are connected. (* If you intend to have your region connected to the white space, the red dotted line will not be shown.)
 
-3. A boundary is required for the map. This could be created using the polygon tool and goes around all the regions. Then rename the region as 'boundary'.
+2. Obstacles could be added in the map. This is done by double clicking on a region intended to be an obstacle. Check the '''Treat as obstacle''' box and click '''ok''' to save it. Double check that the region turns grey, indicating it is an obstacle. 
+
+[[http://ltlmop.github.io/wiki-images/tutorial/regionToObstacle.png]]
+
+3. A boundary is required for the map. This could be created using the polygon tool and goes around all the regions. Then rename the region as '''boundary''' by double clicking on the region.
+
+[[http://ltlmop.github.io/wiki-images/tutorial/boundaryChangeName.png]]
 
 4. Be sure to add 3 calibration points to your map.
 
