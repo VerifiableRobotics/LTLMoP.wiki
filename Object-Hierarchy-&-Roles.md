@@ -97,7 +97,39 @@ Hierarchy (generally, top to bottom):
         * doMotion(destination_region, robot_name=None)
         * onProjUpdated()
         * onMapUpdated()
-        * getHandlerObject("handler_type")
+
+* Ways that it will be queried:
+    * ConfigEditor
+        * Get list of config objects, given a proj reference (to know which spec dir to load)
+            * config.robots
+            * config.propMapping
+            * config.otherStuff
+        * Get list of loadable robot types (list of str)
+        * Get default robot config object given type (str)
+        * Get loadable handler candidate names (str) given robot type (str, possibly "share") and handler type (base class)
+        * Get default handler config object given context_robot_type (str), rtype (str: share or ==context_robot), htype (class), hname (str).  Already overridden by .robot defaults (unless not specified in .robot file corresponding to context_robot_type)
+        * Handler config object needs:
+            .getDescription() == .getMethodByName("__init__").getDescription() [str]
+            .getParameters() == .getMethodByName("__init__").getParameters() [list of para obj]
+            .getMethodNames() [list of str]
+            .getMethodByName() [method obj]
+        * MethodObj has:
+            .getDescription()
+            .getParameters()
+        * Param has:
+            .getDescription()
+            .getValue()
+            .setValue()
+            .getType()
+            .getDefault()
+            .getMin()
+            .getMax()
+            .reset()
+        * String ("robot_name.h_type.h_name.method_name(para1=val, para2=val)") to MethodObj (given ConfigObject that contains robots, robot_name can be "share")
+        * MethodObj to string (given robot name)
+        * saving??
+
+    * Executor
 
 
 
