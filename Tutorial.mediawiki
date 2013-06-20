@@ -74,7 +74,13 @@ Do not add any punctuation in your specification. This may cause compilation err
 
 == Configure a robot ==
 
-Please see the options for robots here (add a page for robots? ). Here we use basicSim, a simulated point robot. All the sensors and actuators are simulated here just to simplify our case here. 
+LTLMoP is currently integrated with a variety of robots. To simplify our tutorial here, we will use the basicSim robot that comes with LTLMoP. BasicSim robot is a point robot operating in a simulated environment. In this case, it will be our simulation window later on. If you are interested in using LTLMoP with other robots, please go to our ASL wiki for more information. 
+
+First go to '''Run > Configure Simulation ... ''' or hit '''Shift + F6 '''.
+
+We will put our experiment name to be Tutorial. Note that the panel on the left allows you to set up a new experiment without deleting your current one. 
+
+Then we need to choose our robot. Under '''Execution Environment''', click on the '''Add Robot ''' button. Another GUI will pop up. 
 
 == Compile the specification ==
 
