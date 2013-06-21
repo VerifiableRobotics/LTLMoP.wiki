@@ -69,11 +69,17 @@ Once your are done, save the map and close the GUI.
 
 ===''Alternative way to add a map to the specification''===
 
-Alternatively, we can import regions from other examples. To do so, go to '''File > Import region file...''' to choose our .regions file.
+Alternatively, we can import regions from other examples. To do so, go to '''File > Import region file...''' to choose our '''.regions''' file.
+
+[[http://ltlmop.github.io/wiki-images/tutorial/importRegionStep.png]]
 
 Here we use the map from the preloaded hideandseek example under '''LTLMoP > src > examples > hideandseek''' folder. 
 
 [[http://ltlmop.github.io/wiki-images/tutorial/importRegionFile.png]]
+
+Click '''OK''' to import the file. To check that we have successfully imported our map, you should see all the region names being shown on the left. 
+
+[[http://ltlmop.github.io/wiki-images/tutorial/regionShown.png]]
 
 == Write your own specification ==
 Now we come back to the main GUI and start writing our specification. For documentation on how to write a specification, please download this [[file|https://github.com/LTLMoP/LTLMoP/raw/development/doc/grammar.pdf]]. Using our map above, we will ask the robot to alternate between Classroom1 and parking. The specification will be as shown below:
