@@ -15,7 +15,7 @@ Once the LTLMoP GUI popped up, go to File > Save and give your project a name. W
 There are two ways to add a map to our experiment. You can either create a new map or import an existing map from other experiments. The two methods are both described below. Please follow the existing map method if you want to speed up this step.
 
 ==='' Create a Map ''===
-Now we can create the map for our mission. Click the ''Edit Regions...'' button on the right and a new GUI will pop up.
+Now we can create the map for our mission. Click the '''Edit Regions...''' button on the right and a new GUI will pop up.
 <center>[[http://ltlmop.github.io/wiki-images/tutorial/editRegion.png]]</center>
 
 Here is the description of the tools on the left:
