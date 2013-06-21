@@ -107,7 +107,8 @@ Hierarchy (generally, top to bottom):
         * Get list of loadable robot types (list of str)
         * Get default robot config object given type (str)
         * Get loadable handler candidate names (str) given robot type (str, possibly "share") and handler type (base class)
-        * Get default handler config object given context_robot_type (str), rtype (str: share or ==context_robot), htype (class), hname (str).  Already overridden by .robot defaults (unless not specified in .robot file corresponding to context_robot_type)
+        * Get default handler config object given rtype (str: share or robot type (str)), htype (class), hname (str).  NOT yet overridden by .robot defaults. Function Name: getHandlerConfigDefault
+        * Get default handler config object given context_robot_type (str), rtype (str: share or ==context_robot), htype (class), hname (str).  Already overridden by .robot defaults (unless not specified in .robot file corresponding to context_robot_type) Function Name: getHandlerConfigInRobot
         * Handler config object needs:
             .getDescription() == .getMethodByName("__init__").getDescription() [str]
             .getParameters() == .getMethodByName("__init__").getParameters() [list of para obj]
