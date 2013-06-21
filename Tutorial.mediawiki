@@ -77,7 +77,7 @@ Here we use the map from the preloaded hideandseek example under '''LTLMoP > src
 
 [[http://ltlmop.github.io/wiki-images/tutorial/importRegionFile.png]]
 
-Click '''OK''' to import the file. To check that we have successfully imported our map, you should see all the region names being shown on the left. 
+Click '''Open''' to import the file. To check that we have successfully imported our map, you should see all the region names being shown on the left. 
 
 [[http://ltlmop.github.io/wiki-images/tutorial/regionShown.png]]
 
