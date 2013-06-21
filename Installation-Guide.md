@@ -13,7 +13,7 @@ This section lists the bare-minimum software that must be installed for LTLMoP t
 
   (Note: you may need to manually add the JDK `bin/` folder to your system path.  On Windows, this can be done from the command-line using the command `setx PATH "%PATH%;C:\Program Files\Java\jdkXXXX\bin"` where XXXX is the JDK version number.  Otherwise, see [this page](http://java.com/en/download/help/path.xml) for more information.)
 
-- **Python 2.6+ and libraries**
+- **Python 2.7+ and libraries**
   
   Most versions of Linux come with Python. Packages can be installed using Synaptic Package Manager (which itself can be installed with Ubuntu Software Center). python-numpy, python-scipy and wx-python can then be installed with Synaptic. The Polygon library for Python can be installed using the installer from the [official website](https://github.com/jraedler/Polygon2/downloads).
 
