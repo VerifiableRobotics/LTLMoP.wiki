@@ -105,8 +105,14 @@ Note that the panel on the left allows you to set up a new experiment without de
 
 == Compile the specification ==
 
-Once a robot is chosen, go to and compile the specification.
+Once a robot is chosen, go to '''Run > Compile''' or press '''F5''' to compile our specification.
 
--Java SE Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+[[http://ltlmop.github.io/wiki-images/tutorial/compile.png]]
 
- 
+Here it shows that the compilation is successful. 
+
+[[http://ltlmop.github.io/wiki-images/tutorial/successCompileSpec.png]]
+
+== Run the experiment ==
+
+With a successful compilation, we will run our experiment. Go to '''Run > Simulate...''' or press '''F6''' to start our experiment. 
