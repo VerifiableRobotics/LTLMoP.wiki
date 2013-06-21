@@ -92,22 +92,22 @@ First go to '''Run > Configure Simulation ... ''' or hit '''Shift + F6 '''.
 
 We will put our experiment name to be '''tutorial'''.(1)
 
+Note that the panel on the left allows you to set up a new experiment without deleting your current one.(2)
+
 [[http://ltlmop.github.io/wiki-images/tutorial/addNewRobot.png]]
 
-Then we need to choose our robot. Under '''Execution Environment''', click on the '''Add Robot ''' button. Another GUI will pop up.(2)
+Then we need to choose our robot. Under '''Execution Environment''', click on the '''Add Robot ''' button. Another GUI will pop up.(3) Here we will choose basicSim to be our robot. All the other handlers will be filled in automatically. 
 
 [[http://ltlmop.github.io/wiki-images/tutorial/chooseBasicSim1.png]]
 [[http://ltlmop.github.io/wiki-images/tutorial/chooseBasicSim2.png]]
 
-
-Note that the panel on the left allows you to set up a new experiment without deleting your current one. 
-
+Click '''ok''' to add our robot. A robot will be shown here. (1) Click '''ok''' again to close the Configuration window and go back to the main GUI. (2)
 
 == Compile the specification ==
 
 Once a robot is chosen, go to '''Run > Compile''' or press '''F5''' to compile our specification.
 
-[[http://ltlmop.github.io/wiki-images/tutorial/compile.png]]
+[[http://ltlmop.github.io/wiki-images/tutorial/compileSpec.png]]
 
 Here it shows that the compilation is successful. 
 
@@ -116,3 +116,10 @@ Here it shows that the compilation is successful.
 == Run the experiment ==
 
 With a successful compilation, we will run our experiment. Go to '''Run > Simulate...''' or press '''F6''' to start our experiment. 
+
+[[http://ltlmop.github.io/wiki-images/tutorial/simulate.png]]
+
+A new simulation window will pop up. Click '''Start''' to run our experiment. Enjoy!
+
+[[http://ltlmop.github.io/wiki-images/tutorial/startSimGUI.png]]
+
