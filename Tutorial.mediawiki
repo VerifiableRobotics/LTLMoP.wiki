@@ -10,7 +10,11 @@ Once the LTLMoP GUI popped up, go to File > Save and give your project a name. W
 <center>[[http://ltlmop.github.io/wiki-images/tutorial/saveProject.png]]</center>
 <center>[[http://ltlmop.github.io/wiki-images/tutorial/saveProjectNaming.png]]</center>
 
-== Create a Map ==
+
+== Map for our experiment == 
+There are two ways to add a map to our experiment. You can either create a new map or import an existing map from other experiments. The two methods are both described below. Please follow the existing map method if you want to speed up this step.
+
+=='" Create a Map "'==
 Now we can create the map for our mission. Click the ''Edit Regions...'' button on the right and a new GUI will pop up.
 <center>[[http://ltlmop.github.io/wiki-images/tutorial/editRegion.png]]</center>
 
@@ -63,7 +67,7 @@ Note that:
 
 Once your are done, save the map and close the GUI.
 
-=='Alternative way to add a map to the specification'==
+=='"Alternative way to add a map to the specification"'==
 
 == Write your own specification ==
 Now we come back to the main GUI and start writing our specification. For documentation on how to write a specification, please download this [[file|https://github.com/LTLMoP/LTLMoP/raw/development/doc/grammar.pdf]]. Using our map above, we will ask the robot to alternate between Classroom1 and parking. The specification will be as shown below:
@@ -86,9 +90,18 @@ First go to '''Run > Configure Simulation ... ''' or hit '''Shift + F6 '''.
 
 [[http://ltlmop.github.io/wiki-images/tutorial/configureSimulation.png]]
 
-We will put our experiment name to be Tutorial. Note that the panel on the left allows you to set up a new experiment without deleting your current one. 
+We will put our experiment name to be '''tutorial'''.(1)
 
-Then we need to choose our robot. Under '''Execution Environment''', click on the '''Add Robot ''' button. Another GUI will pop up. 
+[[http://ltlmop.github.io/wiki-images/tutorial/addNewRobot.png]]
+
+Then we need to choose our robot. Under '''Execution Environment''', click on the '''Add Robot ''' button. Another GUI will pop up.(2)
+
+[[http://ltlmop.github.io/wiki-images/tutorial/chooseBasicSim1.png]]
+[[http://ltlmop.github.io/wiki-images/tutorial/chooseBasicSim2.png]]
+
+
+Note that the panel on the left allows you to set up a new experiment without deleting your current one. 
+
 
 == Compile the specification ==
 
