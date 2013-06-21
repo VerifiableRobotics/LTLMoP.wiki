@@ -45,7 +45,9 @@ Here is an example of a map created. This region is located under '''LTLMoP > sr
 
 Note that:
 
-1. Please make sure all the regions are connected. If you see a red dotted line between two regions, this means the two regions are connected. (* If you intend to have your region connected to the white space, the red dotted line will not be shown.)
+1. Please make sure all the regions are connected. If you see a red dotted line between two regions, this means the two regions are connected. (* If you intend to have your region connected to the white space, the red dotted line will not be shown.) Here we have circled some of the connections in black. 
+
+[[http://ltlmop.github.io/wiki-images/tutorial/regionConnection.png]]
 
 2. Obstacles could be added in the map. This is done by double clicking on a region intended to be an obstacle. Check the '''Treat as obstacle''' box and click '''ok''' to save it. Double check that the region turns grey, indicating it is an obstacle. 
 
@@ -61,14 +63,18 @@ Note that:
 
 Once your are done, save the map and close the GUI.
 
+=='Alternative way to add a map to the specification'==
+
 == Write your own specification ==
 Now we come back to the main GUI and start writing our specification. For documentation on how to write a specification, please download this [[file|https://github.com/LTLMoP/LTLMoP/raw/development/doc/grammar.pdf]]. Using our map above, we will ask the robot to alternate between Classroom1 and parking. The specification will be as shown below:
 <pre>
 go to Classroom1
-go to parking
+go to Parking
 </pre>
 
 and this is how it looks like in our specification editor. 
+
+[[http://ltlmop.github.io/wiki-images/tutorial/specInEditor.png]]
 
 Do not add any punctuation in your specification. This may cause compilation errors later on. 
 
@@ -77,6 +83,8 @@ Do not add any punctuation in your specification. This may cause compilation err
 LTLMoP is currently integrated with a variety of robots. To simplify our tutorial here, we will use the basicSim robot that comes with LTLMoP. BasicSim robot is a point robot operating in a simulated environment. In this case, it will be our simulation window later on. If you are interested in using LTLMoP with other robots, please go to our ASL wiki for more information. 
 
 First go to '''Run > Configure Simulation ... ''' or hit '''Shift + F6 '''.
+
+[[http://ltlmop.github.io/wiki-images/tutorial/configureSimulation.png]]
 
 We will put our experiment name to be Tutorial. Note that the panel on the left allows you to set up a new experiment without deleting your current one. 
 
