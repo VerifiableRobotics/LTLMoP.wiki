@@ -66,4 +66,12 @@ In this example, the robot (NXT) is asked to follow a line on the ground.
 * The ability to specify the "line follow" behavior
 
 
+## ltlediting
+### Robot mission explanation
+The robot is asked to patrol the porch or living region infinitely often.
+### Features demonstrated in this example
+* The ability to give a mission specification in LTL formulas.
+
+
+
 
