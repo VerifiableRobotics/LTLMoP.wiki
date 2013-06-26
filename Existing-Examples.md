@@ -2,7 +2,7 @@
 
 Here is a list of robot mission examples for LTLMoP. All examples are located in the `src/examples` folder.
 
-## **Spider**
+## Spider
 ### Robot mission explanation
 For this mission the Spider robot will walk across the field and go scare the Nao robot. The spider robot will start under a box and will start to move once the box is removed. The spider will utilize different walking gaits based on the terrain it is currently working through. Once the spider robot get into the region where the Nao robot locates, the spider robot will perform predefined actions. The Nao robot will react in response.
 ### Features demonstrated in this example
@@ -37,7 +37,12 @@ For this example, the robot acts as an employee in a simple grocery store enviro
 * An unsynthesizable specification if no behavior is specified for the situation when all aisles have spills.
 
 
-
-
+## hideandseek
+### Robot mission explanation
+The robot starts in the parking lot. If it is a seeker, it will stay there and count until it hears a ready whistle. Then the robot will search all the hiding spots until it finds someone. The robot becomes a hider once it found someone. As a hider, the robot will go back to the parking lot and wait for counting to start. Once that happens, the robot will go hide somewhere and whistle.
+### Features demonstrated in this example
+* A relatively complex real-world example
+* The ability to refer to multiple regions with a group name and quantifiers. 
+* The ability to specify a region with locative propositions.
 
 
