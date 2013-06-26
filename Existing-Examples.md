@@ -1,6 +1,6 @@
 # Existing Examples
 
-Here is a list of robot mission examples for LTLMoP. All examples are located in the `src/examples` folder.
+Here is a list of robot mission examples for LTLMoP. All examples are located in the `src/examples` folder. The folder `src/examples/testing` contains examples for developers only.
 
 ## Spider
 ### Robot mission explanation
