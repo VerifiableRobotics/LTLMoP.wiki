@@ -58,5 +58,12 @@ In this example, the robot is asked to go around all regions and search for mark
 * The ability to refer to multiple regions with a group name and quantifiers. 
 
 
+## lineFollower
+### Robot mission explanation
+In this example, the robot (NXT) is asked to follow a line on the ground.
+### Features demonstrated in this example
+* The ability to execute an example without localization of the robot
+* The ability to specify the "line follow" behavior
+
 
 
