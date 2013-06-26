@@ -73,5 +73,14 @@ The robot is asked to patrol the porch or living region infinitely often.
 * The ability to give a mission specification in LTL formulas.
 
 
+## meals
+### Robot mission explanation
+In this example, the robot is asked to go to kitchen, pick up meals and deliver them to region r1 and r2. The robot can carry up to two meals at once. 
+### Features demonstrated in this example
+* The robot will always try to carry as many items as it could.
+* The ability to specify picking up, carrying and dropping an item
+
+
+
 
 
