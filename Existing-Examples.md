@@ -2,7 +2,7 @@
 
 Here is a list of robot mission examples for LTLMoP. All examples are located in the `src/examples` folder.
 
-## Spider
+## **Spider**
 ### Robot mission explanation
 For this mission the Spider robot will walk across the field and go scare the Nao robot. The spider robot will start under a box and will start to move once the box is removed. The spider will utilize different walking gaits based on the terrain it is currently working through. Once the spider robot get into the region where the Nao robot locates, the spider robot will perform predefined actions. The Nao robot will react in response.
 ### Features demonstrated in this example
