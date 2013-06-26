@@ -81,6 +81,12 @@ In this example, the robot is asked to go to kitchen, pick up meals and deliver 
 * The ability to specify picking up, carrying and dropping an item
 
 
+## slup_unsynth
+### Robot mission explanation
+Three simple examples specified in natural language. All three examples are not synthesizable. 
+### Features demonstrated in this example
+* The ability to give a mission specification in natural language.
+* Examples of unsynthesizable specifications.
 
 
 
