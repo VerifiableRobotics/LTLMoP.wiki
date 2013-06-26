@@ -46,3 +46,17 @@ The robot starts in the parking lot. If it is a seeker, it will stay there and c
 * The ability to specify a region with locative propositions.
 
 
+
+
+
+## iRobotCreate
+### Robot mission explanation
+In this example, the robot is asked to go around all regions and search for markers. Once it found a marker, it will first ask the human user for a confirmation. If the human user confirm the action, the robot will pick the marker up and drop it into a designated region.
+### Features demonstrated in this example
+* The ability to prompt for a confirmation from the human user
+* The ability to specify picking up, carrying and dropping an item
+* The ability to refer to multiple regions with a group name and quantifiers. 
+
+
+
+
