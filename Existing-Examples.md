@@ -25,8 +25,16 @@ In this example, the robot is asked to follow a moving target in a predefined en
 ### Features demonstrated in this example
 * The ability to give a mission specification in LTL formulas.
 * The ability to specify the "follow" behavior
+* An unsynthesizable specification if the robot is asked to never go to some regions that the target might go
 
 
+
+## grocery
+### Robot mission explanation
+For this example, the robot acts as an employee in a simple grocery store environment. The mission of the robot is to patrol around the store, and report to the manager if there is any missing item from the shelf. In addition, if the robot detects a spill on the aisles, it needs to avoid that aisles.
+### Features demonstrated in this example
+* The ability to keep track the status of the environment (spills)
+* An unsynthesizable specification if no behavior is specified for the situation when all aisles have spills.
 
 
 
