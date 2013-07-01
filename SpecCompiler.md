@@ -18,13 +18,13 @@ If a map is used, in addition to several optional steps (described [below](SpecC
 
 ### Details ###
 
-* **Locative phrase substitution**: Detect any non-projective prepositional phrases (e.g. "between r1 and r2") in the specification, create a new region in the map that corresponds to this location (in this case, ConvexHull(r1 ∪ r2)\\(r1 ∪ r2)), and substitute the phrase with a reference to the name of the new region (e.g. "_between_r1_and_r2").
+* **Locative phrase substitution**: Detect any non-projective prepositional phrases (e.g. "between r1 and r2") in the specification, create a new region in the map that corresponds to this location (in this case, ConvexHull(r1 ∪ r2)\\(r1 ∪ r2)), and substitute the phrase with a reference to the name of the new region (e.g. "_between_r1_and_r2").  For more information see [Map Processing](Map-Processing#locative-region-generation).
 
 * **Specification Parser**: Takes a specification and a list of proposition names (regions, sensors, actuators, etc.) and creates an equivalent LTL specification.  See [Parsers](Parsers) for more information.
 
-* **Overlapping region resolution**: Splits up any overlapping regions.  For example: consider a map of only "r1" and "r2", which partially overlap.  These regions would be replaced by [r1\\r2, r1 ∩ r2, r2\\r1].
+* **Overlapping region resolution**: Splits up any overlapping regions.  For example: consider a map of only "r1" and "r2", which partially overlap.  These regions would be replaced by [r1\\r2, r1 ∩ r2, r2\\r1].  For more information see [Map Processing](Map-Processing#overlapping-region-resolution).
 
-* **Convex decomposition algorithm**: Break up any concave regions into convex subregions (using the MP5 algorithm).  This is only necessary for [motion control handlers](Handlers#motion-control) that require convex regions.
+* **Convex decomposition algorithm**: Break up any concave regions into convex subregions (using the MP5 algorithm).  This is only necessary for [motion control handlers](Handlers#motion-control) that require convex regions.  For more information see [Map Processing](Map-Processing#convex-decomposition-algorithm).
 
 * **Topological adjacency calculation**: For each region, determine which other regions can be reached from it directly.  Currently, this assumes topological adjacency if and only if two regions have at least one face (or subface) in common. (TODO: How to add in dynamics-based calculations?)
 
