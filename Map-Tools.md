@@ -9,9 +9,9 @@ image here.
 
 Note: Input _region_A_ and _region_B_ must be convex. The new_region does not include either _region_A_ or _region_B_.
 
-* new_region = **regionNear**( _region_A_, _dist_ = 50)
+* new_region = **regionNear**( _region_A_, _dist_ = 50 )
 This function generates a new_region that represents the area near the given _region_A_ within a given distance _dist_ (in pixels), as shown in the drawing below.
 
 image here.
 
-Note: Input region_A must be convex. The new_region includes _region_A_.
+Note: Input _region_A_ must be convex. The new_region includes _region_A_.
