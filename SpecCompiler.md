@@ -6,7 +6,15 @@ Broadly, this operation can be split into two steps: Parsing (Specification + Ma
 
 ### Overview ###
 
-![SpecCompiler: Parsing Overview](http://ltlmop.github.io/wiki-images/SpecCompiler%20parse.svg)
+SpecCompiler takes as input a task specification and _either_ a [map of the physical workspace](Maps) _or_ an [abstract description of the workspace topology](Topology Description File).  Note that if a map is used, extra pre-processing is performed on it before parsing (see [Map Processing](SpecCompiler#map-processing)).
+
+![SpecCompiler: Parsing Overview](http://ltlmop.github.io/wiki-images/SpecCompiler%20parse%20new.svg)
+
+### Map Processing ###
+
+If a map is used, in addition to several optional steps (described [below](SpecCompiler#details)), topological adjacency information must be extracted from the map. 
+
+![SpecCompiler: Map Processing Overview](http://ltlmop.github.io/wiki-images/SpecCompiler%20maptools.svg)
 
 ### Details ###
 
