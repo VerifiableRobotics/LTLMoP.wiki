@@ -5,7 +5,7 @@ This is a collection of tools for processing the [workspace map](Maps).
 * new_region = **regionBetween**( _region_A_, _region_B_ )
 This function generates a new_region that is between the two given regions _region_A_ and _region_B_, as shown in the drawing below.
 
-image here.
+![Drawing shows new_region between region_A and region_B](http://jimjing.cheesecakepark.net/wikiImage/region%20bwtween.pdf)
 
 Note: Input _region_A_ and _region_B_ must be convex. The new_region does not include either _region_A_ or _region_B_. The new_region will be named as: _between_region_A_name_and_region_B_name
 
