@@ -23,10 +23,10 @@ Note: Input _region_A_ must be convex. The new_region includes _region_A_. The n
 * new_map = **checkOverlapping**( _map_ )
 This function splits up any overlapping regions in a given _map_. _map_ is a list of region objects. Any regions that overlap with others will be split into smaller subregions. Subregions have references to original regions. As shown in the drawing below, region_A and region_B are split into three subregions p_1, p_2, and p_3. p_1 and p_3 have reference to region_A. p_2 and p_3 have reference to region_B. 
 
-image here.
+![Drawing shows splitting overlapping regions](http://jimjing.cheesecakepark.net/wikiImage/overlap.svg)
 
 ## Convex decomposition algorithm
 * new_map = **decompose**( _map_ )
 This function breaks up any concave regions in a given _map_ into convex subregions, using the MP5 algorithm). Subregions have references to original regions. As shown in the drawing below, region_A and region_B are split into five subregions p_1, p_2, p_3, p_4, and p_5. p_1 and p_2 have reference to region_A. p_3, p_4 and p_5 have reference to region_B.
 
-image here.
+![Drawing shows decomposing concave regions](http://jimjing.cheesecakepark.net/wikiImage/decomp.svg)
