@@ -28,7 +28,7 @@ If a map is used, in addition to several optional steps (described [below](SpecC
 
 * **Topological adjacency calculation**: For each region, determine which other regions can be reached from it directly.  Currently, this assumes topological adjacency if and only if two regions have at least one face (or subface) in common. (TODO: How to add in dynamics-based calculations?)
 
-* **Decomposed region name substitution**: Map Processing will output a map with regions named "p1", "p2", etc.  This step modifies the specification to refer to these subregion names (so that the specification correctly corresponds with the updated abstraction).  Note: (1) This is done after, instead of before, parsing the specification because--among other reason-- it introduces parentheses into the specification.  (2) To map these subregion names back to the human-readable name of their original parent region, see `getAnnotatedRegionName()` (TODO: fix reference)
+* **Decomposed region name substitution**: Map Processing will output a map with regions named "p1", "p2", etc.  This step modifies the specification to refer to these subregion names (so that the specification correctly corresponds with the updated abstraction).  Note: (1) This is done after, instead of before, parsing the specification because—among other reasons— it introduces parentheses into the specification.  (2) To map these subregion names back to the human-readable name of their original parent region, see `getAnnotatedRegionName()` (TODO: fix reference)
 
 * **Topological constraint addition**: Add LTL corresponding to the topological constraints to the system requirements portion of the specification
 
