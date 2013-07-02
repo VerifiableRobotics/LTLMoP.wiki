@@ -79,12 +79,13 @@ In this example, the robot is asked to go to kitchen, pick up meals and deliver 
 * The ability to specify picking up, carrying and dropping an item
 
 
-## slup_unsynth
+## slurp_unsynth
 ### Robot mission explanation
 Three simple examples specified in natural language. All three examples are not synthesizable. 
 * camera: The robot is asked to both "not activate camera in restricted area" and "always activate your camera"
 * follow: The robot is asked to both follow a target and "not go into the kitchen"
 * meal: The robot is asked to both deliver meals to all patient rooms and "not go into any public rooms"
+
 ### Features demonstrated in this example
 * The ability to give a mission specification in natural language.
 * Examples of unsynthesizable specifications.
