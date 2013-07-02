@@ -54,7 +54,21 @@ Relevant CompileOptions in the `.spec` file (set to `True` to enable and `False`
 ## Synthesis ##
 
 ### Overview ###
+Synthesis produces a correct-by-construction discrete controller from a LTL specification.  (Unless the specification is unrealizable.)
+
+LTLMoP currently supports two synthesis tools:
+* JTLV-GROne, written in Java using the [JTLV](http://jtlv.ysaar.net/) framework.  _(Default)_
+* [slugs](https://github.com/ltlmop/slugs), written in C++ _(Beta)_
 
 ### Configuration ###
 Relevant CompileOptions in the `.spec` file (set to `True` to enable and `False` to disable):
 * `fastslow` (Use fast/slow semantics, for both synthesis and execution)
+* `explicit_strategy` (Export the strategy as an explicit automaton, instead of a more-compact BDD)
+
+### Input Files ###
+* JTLV-GROne takes a `.smv` file, listing the names of propositions and to which player each belongs, as well a `.ltl` file containing the specification.
+
+* slugs has its own input file format (`.slugsin`) which contains both proposition names/players and a RPN-formatted specification, but a script is included in its distribution to convert JTLV-GROne input to slugs format (if you are using LTLMoP, though, you do not need to worry about this).
+
+### Output Files ###
+The synthesis tools can export the strategy as either an explicit-state automaton (`.aut` file) or a BDD (`.bdd` file).  These should function equivalently; the BDD is generally more compact, but for some applications an explicit-state strategy is easier to manipulate.
