@@ -1,3 +1,7 @@
+
+
+= WARNING: This page is deprecated!!! =
+
 == Overview==
 
 LTLMoP allows us to use a language very close to structured English in order to control a robot in a region-based environment. However, different environments and different robots involve the use of different motion planning techniques, robot dynamics and kinematics, sensor/actuator information, and different scenarios under which to perform.
