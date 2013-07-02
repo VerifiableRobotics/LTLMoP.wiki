@@ -1,41 +1,40 @@
-* Load info about handlers (class introspection)
+* Load info about handlers (class inspection)
 * Load and write experiment config files
 * Instantiate handlers
 * Mediate calls to handlers during execution
 
 ### Handlers
+A handler file defines a handler object that interacts with low-level controllers. All handler files are stored in the `lib/handlers` folder with the following structure.
 
 Folder structure:
-
 * `lib/handlers`
     * `robot1`
+        * `InitHandler`
+        * `DriveHandler`
+        * `SensorHandler`
     * `robot2`
+        * `InitHandler`
+        * `ActuatorHandler`
     * `shared`
         * `pose`
         * `motionControl`
         * ...
 
-Classes and subclasses:
-
-* Handler
-  
-  All following handlers are a subclass of the Handler object, which takes a reference of the LTLMoPExecutor object when instantiated. 
-    * InitHandler: perform any pre-experiment initialization 
-    * SensorHandler: handle connection to sensors and abstraction (continuous sensor value -> discretized value over proposition(s))
-    * ActuatorHandler: handle connection to actuators and abstraction (discretized actuator value -> continuous action)
-    * PoseHandler: handle connection to pose provider and abstraction (continuous pose -> region in discrete workspace)
-    * MotionControlHandler: control high-level region-to-region movement (start region, dest. region -> motion)
-        * needs to specify whether it depends on lower-level movement handlers or not (or both)
-        * needs to provide a `stop()` method to abort any action and stay in place
-    * DriveHandler (optional): converts global [v_x, v_y] vector to-- for example-- [v, w]
-        * needs to specify what type(s) of command it generates
-    * LocomotionCommandHandler (optional): sends motor commands to robot
-        * needs to specify what type(s) of command it expects to receive
+All handlers are a subclass of the Handler object (as defined in `lib/handlers/handlerTemplates.py`), which takes a reference of the [Executor](Executor) object when instantiated. 
+    * InitHandler: Perform any pre-experiment initialization 
+    * SensorHandler: Handle connection to sensors and abstraction (continuous sensor value -> discretized value over proposition(s))
+    * ActuatorHandler: Handle connection to actuators and abstraction (discretized actuator value -> continuous action)
+    * PoseHandler: Handle connection to pose provider and abstraction (continuous pose -> region in discrete workspace)
+    * MotionControlHandler: Control high-level region-to-region movement (start region, dest. region -> motion)
+        * Needs to specify whether it depends on lower-level movement handlers or not (or both)
+        * Needs to provide a `stop()` method to abort any action and stay in place
+    * DriveHandler (optional): Converts global [v_x, v_y] vector to-- for example-- [v, w]
+        * Needs to specify what type(s) of command it generates
+    * LocomotionCommandHandler (optional): Sends motor commands to robot
+        * Needs to specify what type(s) of command it expects to receive
 
 ### Configuration
-Defined in hsubConfigObjects.py to keep things separated.
-
-Each has `__str__()` function for saving to file (except maybe multiline ones?)
+All configurations are defined in hsubConfigObjects.py to keep things separated. Each configuration object has a `__repr__()` function for user friendly printing.
 
 Hierarchy (generally, top to bottom):
 * ExperimentConfig
@@ -43,8 +42,11 @@ Hierarchy (generally, top to bottom):
     * Corresponds to a `.config` file in the `configs/` subdirectory of a Project
     * Contains:
         * One or more RobotConfigs
+        * Name of the main robot for this experiment config
+        * Set of propositions that are initially True for the experiment
         * Path to `.config` file, or `None`
         * Mapping from proposition names to collection (Boolean formula?) of HandlerConfigs
+        * (Optional) Region tags
 
 * RobotConfig
     * Information about a robot involved in the experiment
@@ -116,4 +118,3 @@ Hierarchy (generally, top to bottom):
         * saving??
 
     * Executor
-
