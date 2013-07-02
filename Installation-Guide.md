@@ -78,7 +78,7 @@ Platform-specific Notes
 ```
 
 Note: This trick is from [this page on the wxWidgets Wiki](http://wiki.wxwidgets.org/WxMac-specific_topics#Retina_display_support).
-
+<br>Note: If this doesn't work, try modifying `/System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Info.plist` instead
 
 Special warning for users of the Aldebaran Nao
 ----------------------------------------------
