@@ -74,20 +74,22 @@ All configurations are defined in hsubConfigObjects.py to keep things separated.
     * An argument to a handler method
     * Contains name, description, type, value, and default as determined by performing introspection on the individual handler modules
 
-* HandlerSubsystem
-    * Input: proj (for config file path, prop names, map, etc.) 
-    * Main Method: construct compiled runtimeStr for each handler, instantiate all handlers, string2Method for configEditor(?)
-    * prop_mapping maps from prop names to ParametrizedHandlerMethod
-    * Public methods:
-        * setExecutionContext(executor_obj)
-        * initializeHandlers()
-        * getSensorValue(sensor_name)
-        * setActuatorValue(actuator_name)
-        * doMotion(destination_region, robot_name=None)
-        * onProjUpdated()
-        * onMapUpdated()
+## HandlerSubsystem
+* Input: proj (for config file path, prop names, map, etc.) 
+* Main Method: construct compiled runtimeStr for each handler, instantiate all handlers, string2Method for configEditor(?)
+* prop_mapping maps from prop names to HandlerMethodConfig
+* Public methods:
+    * setExecutionContext(executor_obj)
+    * initializeHandlers()
+    * getSensorValue(sensor_name)
+    * setActuatorValue(actuator_name)
+    * doMotion(destination_region, robot_name=None)
+    * onProjUpdated()
+    * onMapUpdated()
 
-* Ways that it will be queried:
+
+### Internal Methods
+* Ways that data will be queried:
     * ConfigEditor
         * Get list of config objects, given a proj reference (to know which spec dir to load)
             * config.robots
@@ -118,5 +120,3 @@ All configurations are defined in hsubConfigObjects.py to keep things separated.
         * String ("robot_name.h_type.h_name.method_name(para1=val, para2=val)") to MethodObj (given ConfigObject that contains robots, robot_name can be "share")
         * MethodObj to string (given robot name)
         * saving??
-
-    * Executor
