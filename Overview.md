@@ -10,8 +10,8 @@ This page presents an overview of the system, with links to subcomponents for fu
 In general, workflow within LTLMoP is as follows:
 
 * The user writes a [task specification](Task Specifications) over an [abstraction of the problem](Task Specifications#abstraction) (using [SpecEditor](SpecEditor))
-* This specification, combined with a [workspace map](Maps) (created using [RegionEditor](RegionEditor)<sup>1</sup>), is transformed by a [parser](Parsers) into an [LTL specification](SpecCompiler#ltl-input-format)
-* A [synthesis tool](SpecCompiler#synthesis-tools) attempts to create a [discrete control strategy](Strategies) that satisfies the LTL specification.
+* This specification, combined with a [workspace map](Maps) (created using [RegionEditor](RegionEditor)<sup>1</sup>), is transformed by a [parser](SpecCompiler#parsing) into an [LTL specification](SpecCompiler#ltl-input-format)
+* A [synthesis tool](SpecCompiler#synthesis) attempts to create a [discrete control strategy](Strategies) that satisfies the LTL specification.
 * If a strategy exists (i.e. the specification is [synthesizable](Analysis#overview)):
   * The [Executor](Executor) composes the discrete strategy with [continuous control handlers](Handler-Subsystem) to create a hybrid controller 
   * The way in which the strategy is composed with handlers is determined by an [execution configuration](ConfigEditor#execution-configurations) (created with [ConfigEditor](ConfigEditor)<sup>1</sup>)
