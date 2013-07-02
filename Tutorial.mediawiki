@@ -1,4 +1,3 @@
-**Editing in progress**
 == Overview==
 In order to run LTLMoP, you will need a map and a specification. The following tutorial will show you how to create a map and a specification. From there, you can choose your robot and run your experiment. 
 
