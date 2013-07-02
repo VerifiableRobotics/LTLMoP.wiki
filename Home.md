@@ -1,7 +1,7 @@
 Welcome to the LTLMoP wiki!
 
-- [Installation guide](Installation-Guide)
-- [Overview](Overview)
-- [Examples](Existing-Examples)
-- [Tutorial](Tutorial)
+- [Installation guide](//github.com/LTLMoP/LTLMoP/wiki/Installation-Guide)
+- [Overview](//github.com/LTLMoP/LTLMoP/wiki/Overview)
+- [Examples](//github.com/LTLMoP/LTLMoP/wiki/Existing-Examples)
+- [Tutorial](//github.com/LTLMoP/LTLMoP/wiki/Tutorial)
 - [Report a bug](https://github.com/LTLMoP/LTLMoP/issues)
