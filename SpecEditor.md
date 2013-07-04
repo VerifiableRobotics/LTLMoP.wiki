@@ -1,6 +1,6 @@
 ## <center>Overview</center>
 The specification editor (specEditor.py) is where the user specifies a mission for the robot, by dictating tasks in one of the supported languages. It consists of three windows, as shown below and explained in detail in the remainder of this page, as well as a menu bar:
-<center>placeholder</center>
+<center>![specEditor Overview](https://dl.dropboxusercontent.com/u/43993203/Github%20Wiki/overview.png)</center>
 * Main window: This is where the user actually types in the specification tasks (components of the robot's mission)
 * Right window: Regions - Sensors - Actuators - Custom Propositions
 * Bottom window: Compiler Log - LTL Output - Workspace Decomposition
