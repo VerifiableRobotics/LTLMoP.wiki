@@ -33,3 +33,9 @@ The choice is made in the Compilation Options (?) menu, as shown below:
 #### Compiler Log
 #### LTL Output
 #### Workspace Decomposition
+
+### <center>Menu bar</center>
+#### File
+#### Edit
+#### Run
+#### Debug
