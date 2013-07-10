@@ -15,7 +15,7 @@ In general, workflow within LTLMoP is as follows:
   * This hybrid controller is then used to control a [real or simulated robot](Supported Robots), with real-time execution status displayed in the [Execution Status Monitor](Execution Status Monitor)
 * If a strategy does not exist (i.e. the specification is [unsynthesizable](Analysis#overview)):
   * [Analysis tools](Analysis) help the user to determine the cause of unsynthesizability.
-  * Some [feedback](Analysis#feedback) is shown directly in SpecEditor, but in more complex cases the interactive [Counter-strategy Visualizer](Mopsy) can provide further insight.
+  * Some [feedback](Analysis#feedback) is shown directly in SpecEditor, but in more complex cases the interactive [Counter-strategy Visualizer](Counter-strategy Visualizer) can provide further insight.
 
 ***
 <small>1. In most cases, there is no need to manually start any application other than SpecEditor.  They are all accessible from the SpecEditor GUI.</small>
