@@ -29,7 +29,7 @@ For this example, the robot acts as a firefighter in a simple household environm
 * The ability to refer to multiple regions with a group name and quantifiers.
 * The ability to give a mission specification in LTL formulas. (SpecInLTL.spec)
 ### Related Publication
-* Cameron Finucane, Gangyuan Jing, Hadas Kress-Gazit: [LTLMoP: Experimenting with language, Temporal Logic and robot control.](http://verifiablerobotics.com/Publications/FJKG_IROS10.pdf) IROS 2010: 1988-1993
+Cameron Finucane, Gangyuan Jing, Hadas Kress-Gazit: [LTLMoP: Experimenting with language, Temporal Logic and robot control.](http://verifiablerobotics.com/Publications/FJKG_IROS10.pdf) IROS 2010: 1988-1993
 
 
 
@@ -49,7 +49,8 @@ For this example, the robot acts as an employee in a simple grocery store enviro
 ### Features demonstrated in this example
 * The ability to keep track the status of the environment (spills)
 * An unsynthesizable specification if no behavior is specified for the situation when all aisles have spills.
-
+### Related Publication
+Gangyuan Jing, Cameron Finucane, Vasumathi Raman, Hadas Kress-Gazit: [Correct high-level robot control from structured English.](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6225161&tag=1) ICRA 2012: 3543-3544
 
 ## HideAndSeek
 ### Robot mission explanation
@@ -59,7 +60,7 @@ The robot starts in the parking lot. If it is a seeker, it will stay there and c
 * The ability to refer to multiple regions with a group name and quantifiers. 
 * The ability to specify a region with locative propositions.
 ### Related Publication
-* Cameron Finucane, Gangyuan Jing, Hadas Kress-Gazit: Designing Reactive Robot Controllers with LTLMoP. Automated Action Planning for Autonomous Mobile Robots 2011
+Cameron Finucane, Gangyuan Jing, Hadas Kress-Gazit: Designing Reactive Robot Controllers with LTLMoP. Automated Action Planning for Autonomous Mobile Robots 2011
 
 ## CleanRooms
 ### Robot mission explanation
