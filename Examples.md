@@ -1,16 +1,16 @@
 Here is a list of robot mission examples for LTLMoP. All examples are located in the `src/examples` folder. The folder `src/examples/testing` contains examples for developers only.
 
-Table of Content
-* [ScareTheRobot](Existing-Examples#scaretherobot)
-* [FireFighting](Existing-Examples#firefighting)
-* [FellowInLTL](Existing-Examples#fellowinltl)
-* [Grocery](Existing-Examples#grocery)
-* [HideAndSeek](Existing-Examples#hideandseek)
-* [CleanRooms](Existing-Examples#cleanrooms)
-* [LineFollower](Existing-Examples#linefollower)
-* [DeliverMeals](Existing-Examples#delivermeals)
-* [slurp_unsynth](Existing-Examples#slurp_unsynth)
-* [unsynth](Existing-Examples#unsynth)
+Table of Contents
+* [ScareTheRobot](Examples#scaretherobot)
+* [FireFighting](Examples#firefighting)
+* [FellowInLTL](Examples#fellowinltl)
+* [Grocery](Examples#grocery)
+* [HideAndSeek](Examples#hideandseek)
+* [CleanRooms](Examples#cleanrooms)
+* [LineFollower](Examples#linefollower)
+* [DeliverMeals](Examples#delivermeals)
+* [slurp_unsynth](Examples#slurp_unsynth)
+* [unsynth](Examples#unsynth)
 
 
 ## ScareTheRobot
@@ -28,6 +28,7 @@ For this example, the robot acts as a firefighter in a simple household environm
 * The ability to specify picking up, carrying and dropping an item
 * The ability to refer to multiple regions with a group name and quantifiers.
 * The ability to give a mission specification in LTL formulas. (SpecInLTL.spec)
+
 ### Related Publication
 Cameron Finucane, Gangyuan Jing, Hadas Kress-Gazit: [LTLMoP: Experimenting with language, Temporal Logic and robot control.](http://verifiablerobotics.com/Publications/FJKG_IROS10.pdf) IROS 2010: 1988-1993
 
@@ -49,6 +50,7 @@ For this example, the robot acts as an employee in a simple grocery store enviro
 ### Features demonstrated in this example
 * The ability to keep track the status of the environment (spills)
 * An unsynthesizable specification if no behavior is specified for the situation when all aisles have spills.
+
 ### Related Publication
 Gangyuan Jing, Cameron Finucane, Vasumathi Raman, Hadas Kress-Gazit: [Correct high-level robot control from structured English.](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6225161&tag=1) ICRA 2012: 3543-3544
 
@@ -59,6 +61,7 @@ The robot starts in the parking lot. If it is a seeker, it will stay there and c
 * A relatively complex real-world example
 * The ability to refer to multiple regions with a group name and quantifiers. 
 * The ability to specify a region with locative propositions.
+
 ### Related Publication
 Cameron Finucane, Gangyuan Jing, Hadas Kress-Gazit: Designing Reactive Robot Controllers with LTLMoP. Automated Action Planning for Autonomous Mobile Robots 2011
 
@@ -97,6 +100,9 @@ Three simple examples specified in natural language. All three examples are not 
 ### Features demonstrated in this example
 * The ability to give a mission specification in natural language.
 * Examples of unsynthesizable specifications.
+
+# Related Publication
+Daniel J. Brooks, Constantine Lignos, Mikhail S. Medvedev, Ian Perera, Cameron Finucane, Vasumathi Raman, Abraham Shultz, Sean McSheehy, Adam Norton, Hadas Kress-Gazit, Mitchell P. Marcus, Holly A. Yanco: [Situation understanding bot through language and environment.](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6249595) HRI 2012: 419-420
 
 ## unsynth
 ### Robot mission explanation
