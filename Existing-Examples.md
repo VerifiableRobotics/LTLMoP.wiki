@@ -1,15 +1,15 @@
 Here is a list of robot mission examples for LTLMoP. All examples are located in the `src/examples` folder. The folder `src/examples/testing` contains examples for developers only.
 
 Table of Content
-* [ScareTheRobot](Existing-Examples#ScareTheRobot)
-* [FireFighting](Existing-Examples#FireFighting)
-* [FellowInLTL](Existing-Examples#FellowInLTL)
-* [Grocery](Existing-Examples#Grocery)
-* [HideAndSeek](Existing-Examples#HideAndSeek)
-* [CleanRooms](Existing-Examples#CleanRooms)
-* [LineFollower](Existing-Examples#LineFollower)
-* [SpecInLTL](Existing-Examples#SpecInLTL)
-* [DeliverMeals](Existing-Examples#DeliverMeals)
+* [ScareTheRobot](Existing-Examples#scaretherobot)
+* [FireFighting](Existing-Examples#firefighting)
+* [FellowInLTL](Existing-Examples#fellowinltl)
+* [Grocery](Existing-Examples#grocery)
+* [HideAndSeek](Existing-Examples#hideandseek)
+* [CleanRooms](Existing-Examples#cleanrooms)
+* [LineFollower](Existing-Examples#linefollower)
+* [SpecInLTL](Existing-Examples#specinltl)
+* [DeliverMeals](Existing-Examples#delivermeals)
 * [slurp_unsynth](Existing-Examples#slurp_unsynth)
 * [unsynth](Existing-Examples#unsynth)
 
