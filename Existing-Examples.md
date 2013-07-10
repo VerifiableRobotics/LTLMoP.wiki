@@ -8,7 +8,6 @@ Table of Content
 * [HideAndSeek](Existing-Examples#hideandseek)
 * [CleanRooms](Existing-Examples#cleanrooms)
 * [LineFollower](Existing-Examples#linefollower)
-* [SpecInLTL](Existing-Examples#specinltl)
 * [DeliverMeals](Existing-Examples#delivermeals)
 * [slurp_unsynth](Existing-Examples#slurp_unsynth)
 * [unsynth](Existing-Examples#unsynth)
@@ -22,12 +21,15 @@ For this mission the Spider robot will walk across the field and go scare the Na
 * The ability to utilize sensing and actuation from multiple robots simultaneously.
 
 
-## FireFighting
+## FireFighting 
 ### Robot mission explanation
 For this example, the robot acts as a firefighter in a simple household environment. The mission of the robot is to search the whole house, and bring any detected hazardous item to the porch region. In addition, if the robot detects a person, it needs to stay in place and radio for help.
 ### Features demonstrated in this example
 * The ability to specify picking up, carrying and dropping an item
-* The ability to refer to multiple regions with a group name and quantifiers. 
+* The ability to refer to multiple regions with a group name and quantifiers.
+* The ability to give a mission specification in LTL formulas. (SpecInLTL.spec)
+### Related Publication
+* Cameron Finucane, Gangyuan Jing, Hadas Kress-Gazit: [LTLMoP: Experimenting with language, Temporal Logic and robot control.](http://verifiablerobotics.com/Publications/FJKG_IROS10.pdf) IROS 2010: 1988-1993
 
 
 
@@ -56,10 +58,8 @@ The robot starts in the parking lot. If it is a seeker, it will stay there and c
 * A relatively complex real-world example
 * The ability to refer to multiple regions with a group name and quantifiers. 
 * The ability to specify a region with locative propositions.
-
-
-
-
+### Related Publication
+* Cameron Finucane, Gangyuan Jing, Hadas Kress-Gazit: Designing Reactive Robot Controllers with LTLMoP. Automated Action Planning for Autonomous Mobile Robots 2011
 
 ## CleanRooms
 ### Robot mission explanation
@@ -72,17 +72,10 @@ In this example, the robot is asked to go around all regions and search for mark
 
 ## LineFollower
 ### Robot mission explanation
-In this example, the robot (NXT) is asked to follow a line on the ground.
+In this example, the robot (NXT) is asked to follow a line on the ground. This example is not suitable for simulation.
 ### Features demonstrated in this example
 * The ability to execute an example without localization of the robot
 * The ability to specify the "line follow" behavior
-
-
-## SpecInLTL
-### Robot mission explanation
-The robot is asked to patrol the porch or living region infinitely often.
-### Features demonstrated in this example
-* The ability to give a mission specification in LTL formulas.
 
 
 ## DeliverMeals
