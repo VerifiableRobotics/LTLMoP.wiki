@@ -100,7 +100,7 @@ The Edit menu has standard functions that facilitate the writing of specificatio
 #### Run
 The Run menu is used to Compile the specification and then Simulate the mission, given that the compilation (synthesis) process was successful. There are also various Compilation options:
 * [Workspace Decomposition](#decomposition)
-* ["Fast-Slow" Synthesis](SpecCompiler#Synthesis)
+* [Fast-Slow Synthesis](SpecCompiler#Synthesis)
 * [Bit-vector Encoding](SpecCompiler) 
 * [Parser mode](#3languages)
 
