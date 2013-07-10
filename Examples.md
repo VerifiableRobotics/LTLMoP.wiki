@@ -3,7 +3,7 @@ Here is a list of robot mission examples for LTLMoP. All examples are located in
 Table of Contents
 * [ScareTheRobot](Examples#scaretherobot)
 * [FireFighting](Examples#firefighting)
-* [FellowInLTL](Examples#fellowinltl)
+* [FollowInLTL](Examples#followinltl)
 * [Grocery](Examples#grocery)
 * [HideAndSeek](Examples#hideandseek)
 * [CleanRooms](Examples#cleanrooms)
@@ -34,7 +34,7 @@ Cameron Finucane, Gangyuan Jing, Hadas Kress-Gazit: [LTLMoP: Experimenting with 
 
 
 
-## FellowInLTL
+## FollowInLTL
 ### Robot mission explanation
 In this example, the robot is asked to follow a moving target in a predefined environment. What "follow" means in this scenario is to always end up in the same region as the target, but stay in place if the target is constantly moving.
 ### Features demonstrated in this example
