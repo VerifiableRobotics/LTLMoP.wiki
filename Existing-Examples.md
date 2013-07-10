@@ -1,6 +1,6 @@
 Here is a list of robot mission examples for LTLMoP. All examples are located in the `src/examples` folder. The folder `src/examples/testing` contains examples for developers only.
 
-## Spider
+## ScareTheRobot
 ### Robot mission explanation
 For this mission the Spider robot will walk across the field and go scare the Nao robot. The spider robot will start under a box and will start to move once the box is removed. The spider will utilize different walking gaits based on the terrain it is currently working through. Once the spider robot get into the region where the Nao robot locates, the spider robot will perform predefined actions. The Nao robot will react in response.
 ### Features demonstrated in this example
@@ -8,7 +8,7 @@ For this mission the Spider robot will walk across the field and go scare the Na
 * The ability to utilize sensing and actuation from multiple robots simultaneously.
 
 
-## firefighting
+## FireFighting
 ### Robot mission explanation
 For this example, the robot acts as a firefighter in a simple household environment. The mission of the robot is to search the whole house, and bring any detected hazardous item to the porch region. In addition, if the robot detects a person, it needs to stay in place and radio for help.
 ### Features demonstrated in this example
@@ -17,7 +17,7 @@ For this example, the robot acts as a firefighter in a simple household environm
 
 
 
-## followtest
+## FellowInLTL
 ### Robot mission explanation
 In this example, the robot is asked to follow a moving target in a predefined environment. What "follow" means in this scenario is to always end up in the same region as the target, but stay in place if the target is constantly moving.
 ### Features demonstrated in this example
@@ -27,7 +27,7 @@ In this example, the robot is asked to follow a moving target in a predefined en
 
 
 
-## grocery
+## Grocery
 ### Robot mission explanation
 For this example, the robot acts as an employee in a simple grocery store environment. The mission of the robot is to patrol around the store, and report to the manager if there is any missing item from the shelf. In addition, if the robot detects a spill on the aisles, it needs to avoid that aisles.
 ### Features demonstrated in this example
@@ -35,7 +35,7 @@ For this example, the robot acts as an employee in a simple grocery store enviro
 * An unsynthesizable specification if no behavior is specified for the situation when all aisles have spills.
 
 
-## hideandseek
+## HideAndSeek
 ### Robot mission explanation
 The robot starts in the parking lot. If it is a seeker, it will stay there and count until it hears a ready whistle. Then the robot will search all the hiding spots until it finds someone. The robot becomes a hider once it found someone. As a hider, the robot will go back to the parking lot and wait for counting to start. Once that happens, the robot will go hide somewhere and whistle.
 ### Features demonstrated in this example
@@ -47,7 +47,7 @@ The robot starts in the parking lot. If it is a seeker, it will stay there and c
 
 
 
-## iRobotCreate
+## CleanRooms
 ### Robot mission explanation
 In this example, the robot is asked to go around all regions and search for markers. Once it found a marker, it will first ask the human user for a confirmation. If the human user confirm the action, the robot will pick the marker up and drop it into a designated region.
 ### Features demonstrated in this example
@@ -56,7 +56,7 @@ In this example, the robot is asked to go around all regions and search for mark
 * The ability to refer to multiple regions with a group name and quantifiers. 
 
 
-## lineFollower
+## LineFollower
 ### Robot mission explanation
 In this example, the robot (NXT) is asked to follow a line on the ground.
 ### Features demonstrated in this example
@@ -64,14 +64,14 @@ In this example, the robot (NXT) is asked to follow a line on the ground.
 * The ability to specify the "line follow" behavior
 
 
-## ltlediting
+## SpecInLTL
 ### Robot mission explanation
 The robot is asked to patrol the porch or living region infinitely often.
 ### Features demonstrated in this example
 * The ability to give a mission specification in LTL formulas.
 
 
-## meals
+## DeliverMeals
 ### Robot mission explanation
 In this example, the robot is asked to go to kitchen, pick up meals and deliver them to region r1 and r2. The robot can carry up to two meals at once. 
 ### Features demonstrated in this example
