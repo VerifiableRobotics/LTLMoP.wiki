@@ -1,6 +1,6 @@
 == Overview ==
 The Region Editor (regionEditor.py) is the LTLMoP GUI for creating and editing polygonal maps for the discretized workspace.  The region editor can be run or it's own, but is more commonly run from the primary LTLMoP window, in the [[SpecEditor|Specification Editor]].  There are four primary parts to the Region Editor window, shown in the picture below:
-<center>[[http://ltlmop.github.io/wiki-images/regeditor/Overview.png]]</center>
+<center>[[images/regeditor/Overview.png]]</center>
 * [[RegionEditor#MenuBar|Menu Bar]]: This contains 4 drop-down menus that provide access to all of the Region Editor's tasks.
 * [[RegionEditor#Shortcuts|Shortcuts]]: This bar contains shortcuts to 5 commonly used commands.
 * [[RegionEditor#Toolbar|Toolbar]]: This bar contains buttons for the 6 drawing tools used in Region Editor.
@@ -11,7 +11,7 @@ For additional reference, see the [[Tutorial#map-for-our-experiment|Tutorial]] f
 === Menu Bar ===
 
 The Menu Bar provides 4 drop-down menus with access to all of Region Editor's commands.
-<center>[[http://ltlmop.github.io/wiki-images/regeditor/Menus.png]]</center>
+<center>[[images/regeditor/Menus.png]]</center>
 
 The File menu provides access to the following commands:
 * New: Create a new region file, with a blank workspace.
@@ -80,7 +80,7 @@ The Toolbar provides shortcut buttons for accessing most of the tools in the [[R
 === Workspace ===
 
 The Workspace occupies the majority of the Region Editor window, and is where the user draws the desired polygonal map.  The following figure shows an example workspace with an existing map.  Five characteristics of the workspace are shown in this figure:
-<center>[[http://ltlmop.github.io/wiki-images/regeditor/Workspace.png|Workspace]]</center>
+<center>[[images/regeditor/Workspace.png|Workspace]]</center>
 
 # This is the Region Properties dialog box, which can be accessed via the [[RegionEditor#MenuBar|Edit Menu]], or by double-clicking on a region.  The dialog box allows you to change the name of the selected region, change the fill-color of the polygon, and set LTLMoP to treat the selected region as an obstacle (which causes LTLMoP to remove it from the robot's accessible workspace).
 # A boundary region is required for all maps, and can be created manually (by renaming the region to "boundary") or automatically (Tools > Create minimal boundary polygon).  Unlike the other polygons in the map, the boundary polygon is not filled, with only the border and the name visible.
