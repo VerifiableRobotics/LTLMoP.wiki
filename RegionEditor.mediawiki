@@ -1,10 +1,10 @@
 == Overview ==
 The Region Editor (regionEditor.py) is the LTLMoP GUI for creating and editing polygonal maps for the discretized workspace.  The region editor can be run or it's own, but is more commonly run from the primary LTLMoP window, in the [[SpecEditor|Specification Editor]].  There are four primary parts to the Region Editor window, shown in the picture below:
 <center>[[http://ltlmop.github.io/wiki-images/regeditor/Overview.png]]</center>
-* [[#MenuBar|Menu Bar]]: This contains 4 drop-down menus that provide access to all of the Region Editor's tasks.
-* [[#Shortcuts|Shortcuts]]: This bar contains shortcuts to 5 commonly used commands.
-* [[#Toolbar|Toolbar]]: This bar contains buttons for the 6 drawing tools used in Region Editor.
-* [[#Workspace|Workspace]]: The main part of the window, where the map is drawn.
+* [[RegionEditor#MenuBar|Menu Bar]]: This contains 4 drop-down menus that provide access to all of the Region Editor's tasks.
+* [[RegionEditor#Shortcuts|Shortcuts]]: This bar contains shortcuts to 5 commonly used commands.
+* [[RegionEditor#Toolbar|Toolbar]]: This bar contains buttons for the 6 drawing tools used in Region Editor.
+* [[RegionEditor#Workspace|Workspace]]: The main part of the window, where the map is drawn.
 
 For additional reference, see the [[Tutorial#map-for-our-experiment|Tutorial]] for a short tutorial in using the Region Editor.
 
@@ -26,11 +26,11 @@ The File menu provides access to the following commands:
 The Edit menu provides access to the following commands.
 * Undo:  Reverts the most recent change made to the workspace.  Note: this command functions as both an Undo and a Redo button, and will only revert the single most recent change to the workspace (selecting it a 2nd time will restore the undone change).
 * Select All:  Selects all regions in the workspace.
-* Edit Region...:  Opens the [[#Workspace|region properties]] dialog box for the currently selected region.
+* Edit Region...:  Opens the [[RegionEditor#Workspace|region properties]] dialog box for the currently selected region.
 * Duplicate:  Makes a duplicate copy of the currently selected region in the workspace (note that the duplicate region is placed directly on top of the region that it is duplicated from).
 * Delete: Deletes the currently selected region from the workspace.
 
-The Tools menu provides access to the Region Editor's drawing tools.  With the exception of "Create minimal boundary polygon", all of these tools can also be accessed from the [[#Toolbar|Toolbar]].
+The Tools menu provides access to the Region Editor's drawing tools.  With the exception of "Create minimal boundary polygon", all of these tools can also be accessed from the [[RegionEditor#Toolbar|Toolbar]].
 * Selection:  Select objects in the editor.
 * Rectangle:  Draw a rectangle by clicking on two arbitrary points in the editor. 
 * Polygon:  Create a polygon with multiple points. Click on the starting point to close the polygon, or double click when creating the last point to automatically close the polygon.
@@ -43,7 +43,7 @@ The Help menu provides access to the "About Region Editor..." dialog box, which 
 
 === Shortcuts ===
 
-The shortcut bar provides access to 5 commonly used commands from the [[#MenuBar|File and Edit menus]].
+The shortcut bar provides access to 5 commonly used commands from the [[RegionEditor#MenuBar|File and Edit menus]].
 * New: Create a new region file, with a blank workspace.
 * Open...: Open an existing region file.
 * Save: Saves the current workspace to the region file.
@@ -52,7 +52,7 @@ The shortcut bar provides access to 5 commonly used commands from the [[#MenuBar
 
 === Toolbar ===
 
-The Toolbar provides shortcut buttons for accessing most of the tools in the [[#MenuBar|Tools Menu]].
+The Toolbar provides shortcut buttons for accessing most of the tools in the [[RegionEditor#MenuBar|Tools Menu]].
 
 {|
 |Tools
@@ -82,7 +82,7 @@ The Toolbar provides shortcut buttons for accessing most of the tools in the [[#
 The Workspace occupies the majority of the Region Editor window, and is where the user draws the desired polygonal map.  The following figure shows an example workspace with an existing map.  Five characteristics of the workspace are shown in this figure:
 <center>[[http://ltlmop.github.io/wiki-images/regeditor/Workspace.png|Workspace]]</center>
 
-# This is the Region Properties dialog box, which can be accessed via the [[#MenuBar|Edit Menu]], or by double-clicking on a region.  The dialog box allows you to change the name of the selected region, change the fill-color of the polygon, and set LTLMoP to treat the selected region as an obstacle (which causes LTLMoP to remove it from the robot's accessible workspace).
+# This is the Region Properties dialog box, which can be accessed via the [[RegionEditor#MenuBar|Edit Menu]], or by double-clicking on a region.  The dialog box allows you to change the name of the selected region, change the fill-color of the polygon, and set LTLMoP to treat the selected region as an obstacle (which causes LTLMoP to remove it from the robot's accessible workspace).
 # A boundary region is required for all maps, and can be created manually (by renaming the region to "boundary") or automatically (Tools > Create minimal boundary polygon).  Unlike the other polygons in the map, the boundary polygon is not filled, with only the border and the name visible.
 # Polygons that are not convex will be marked by cross-hatching in the fill color.  Such regions may be decomposed to smaller, convex regions, if the motion handler requires it.
 # Polygons that are to be treated as obstacles (by activating the check-box in the Region Properties dialog box), will be indicated by parentheses around the region names.
