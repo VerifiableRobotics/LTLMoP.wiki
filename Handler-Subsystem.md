@@ -59,7 +59,7 @@ All configurations are defined in hsubConfigObjects.py to keep things separated.
 
 * HandlerConfig
     * Three possible states (no need to explicitly track; evident from storage location)
-        1. Load from handler module, fill with defaults from comments (`hsub.handler_configs[robot_type][handler_type]` where `handler_type` is a handler class and `robot_type` is a robot type (string) or `"shared"`).  Warn if type does not match folder name, but don't halt.
+        1. Load from handler module, fill with defaults from comments (`hsub.handler_configs[robot_type][handler_type]` where `handler_type` is a handler class and `robot_type` is a robot type (string) or `"share"`).  Warn if type does not match folder name, but don't halt.
         2. Override method parameter configs with any defaults from `.robot` file (`hsub.robot_configs[robot_type].handlers[handler_type]`)
         3. Override method parameter configs with any defaults from `.config` file (`hsub.experiment_configs[exp_cfg_name].robots[robot_name].handlers[handler_type]`)
     * Contains one or more HandlerMethodConfig
