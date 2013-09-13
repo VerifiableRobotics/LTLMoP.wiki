@@ -64,7 +64,7 @@ Addendum: Setting Up a LTLMoP Development Environment
 -----------------------------------------------------
 
 - LTLMoP uses Git for version tracking.  Make sure it is installed on your system (Windows: get [Git for Windows](http://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git), OS X: run `sudo port install git-core`, Ubuntu: install the `git` Synaptic package).
-- Download and run [this install script](https://raw.github.com/LTLMoP/LTLMoP/development/dist/LTLMoP_GitHub_Setup.py) to help you get set up with a fork of LTLMoP on GitHub and check it out onto your computer.
+- Download and run [this install script](https://github.com/LTLMoP/LTLMoP/archive/installer.zip) to help you get set up with a fork of LTLMoP on GitHub and check it out onto your computer.
 - You may want to install [wxGlade](http://sourceforge.net/projects/wxglade/), which is used for developing the LTLMoP GUIs.
 
 
