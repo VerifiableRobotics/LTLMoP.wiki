@@ -100,7 +100,7 @@ There are three ways to download a copy of LTLMoP:
         - **Mac OS X:** `brew install git` (or, for MacPorts, `sudo port install git-core`)
         - **Ubuntu:** `sudo apt-get install git`
     - Download [this install script](https://rawgithub.com/LTLMoP/LTLMoP/development/dist/LTLMoP_GitHub_Setup.py).
-    - Run the script in Python.
+    - Run the script in Python and the follow the directions.
         - **Windows:** Double-click the file.
         - **Mac OS X:** In a terminal, run `python ~/Downloads/LTLMoP_GitHub_Setup.py` (if you have a different default downloads directory, you will need to change the path).
         - **Ubuntu:** In a terminal, run `python /path/to/downloaded/file`.
@@ -108,16 +108,7 @@ There are three ways to download a copy of LTLMoP:
 **Warning:** On Windows, due to write permissions, LTLMoP does not behave well when installed to the `Program Files` directory.  The recommended install directory is `C:\LTLMoP`.
 ￼￼￼￼￼
 ## Step 3: Prepare LTLMoP for first use
-Compiling the Synthesis Subsystem (JTLV/GROne)
 
-
-This only needs to be done once (unless you upgrade your copy of LTLMoP, in which case you should be sure to do this again!)
-
-- Navigate to the directory `(LTLMoP install dir)/src/etc/jtlv/`
-- Run the `build.sh` script, either by double-clicking it or typing `sh build.sh` at the command prompt.
-- If the script succeeds, it will exit with no output and the `GROne/` directory will contain several `.class` files.
-
-(Note: If you have trouble running the build script, see the instructions in `(LTLMoP install dir)/src/etc/jtlv/JTLV_INSTRUCTIONS`.  Don't forget that the JDK needs to be in your path (see the Dependencies section); if you can't run `javac` successfully from the command-line, the build process will not succeed.)
 
 Now go check out the tutorial.
 
@@ -127,19 +118,27 @@ Now go check out the tutorial.
 You may want to install [wxGlade](http://sourceforge.net/projects/wxglade/), which is used for developing the LTLMoP GUIs.
 
 
-### Platform-specific Notes
-- To get crisp text rendering on Retina Macs, you need to use wxPython >= 2.9 (on MacPorts this may mean you need to use the `py27-wxpython-devel` package) and you need to add the following lines to `Info.plist` inside the `Python.app` package (e.g. `/opt/local/Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app/Contents/Info.plist`):
-
+### Retina display support on OS X
+- To get crisp text rendering on Retina Macs, you need to use wxPython >= 2.9 (for full support, you need >= 2.9.5).
+- If you are not using a Homebrewed Python, you may need to add the following lines to `Info.plist` inside the `Python.app` package (e.g. `/opt/local/Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app/Contents/Info.plist` or `/System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Info.plist`):
 ```
   <key>NSPrincipalClass</key>
   <string>NSApplication</string>
 ```
-
-Note: This trick is from [this page on the wxWidgets Wiki](http://wiki.wxwidgets.org/WxMac-specific_topics#Retina_display_support).
-<br>Note: If this doesn't work, try modifying `/System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Info.plist` instead
+    **Note:** This trick is from [this page on the wxWidgets Wiki](http://wiki.wxwidgets.org/WxMac-specific_topics#Retina_display_support).
 
 ### Installing dependencies with MacPorts
 You should be able to just run: `sudo port install python27 py27-numpy py27-polygon py27-scipy py27-wxpython-devel`.
+
+### Re-compiling the Synthesis Subsystem (JTLV/GROne)
+
+This is done automatically by the `dist/setup.py` script, but if you wish to manually build:
+
+- Navigate to the directory `(LTLMoP install dir)/src/etc/jtlv/`
+- Run the `build.sh` script, either by double-clicking it or typing `sh build.sh` at the command prompt.
+- If the script succeeds, it will exit with no output and the `GROne/` directory will contain several `.class` files.
+
+**Note:** If you have trouble running the build script, see the instructions in `(LTLMoP install dir)/src/etc/jtlv/JTLV_INSTRUCTIONS`.  Don't forget that the JDK needs to be in your path (see the Dependencies section); if you can't run `javac` successfully from the command-line, the build process will not succeed.
 
 ### Special warning for users of the Aldebaran Nao
 
