@@ -31,7 +31,38 @@ Listed here is the bare-minimum software that must be installed for LTLMoP to ru
 1. The Polygon library for Python can be installed using the installer from the [official website](https://bitbucket.org/jraedler/polygon2/downloads).
 
 ### Step-by-Step Guide (Mac OS X) ###
-  For Mac OS X, [MacPorts](http://www.macports.org/install.php) is recommended (though only for users comfortable with the command-line).  Once MacPorts is installed, you can just run `sudo port install python27 py27-numpy py27-polygon py27-scipy py27-wxpython-devel`.
+
+1. To install dependencies on OS X, you will need to install a package manager.  
+
+   **[Homebrew](http://brew.sh/) is recommended, and these instructions will assume you are okay with that choice.**
+   - If you already have a working Homebrew installation, you should skip to Step 4.
+   - If you already have [MacPorts](http://www.macports.org/install.php) installed, please see the appendix.
+
+   To install Homebrew, open up a Terminal window and run:
+   `ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"`
+
+1. If you do not have them already, install the Command Line Tools for Xcode from [Apple's developer downloads website](https://developer.apple.com/downloads) (free but unfortunately requires Apple registration).
+
+1. Run `brew doctor`.  If you see a message like "Consider setting your PATH so that /usr/local/bin
+occurs before /usr/bin", run:
+```
+echo export PATH="/usr/local/bin:$PATH" >> ~/.bash_profile
+source ~/.bash_profile 
+```
+
+1. Ensure you have a java compiler.  Run `javac`; if it asks if you want to install, say yes.
+1. `brew install git`
+1. `brew install python`.  If it complains about having trouble linking, run `brew link --overwrite python`.
+1. Install Numpy and Scipy:
+```
+brew tap samueljohn/python
+brew tap homebrew/science
+pip-2.7 install nose
+brew install numpy scipy
+```
+This will take about ten minutes.
+1. `brew install wxmac`.  This will take a while (10-20 minutes).
+1. `pip install Polygon2`
 
 ### Step-by-Step Guide (Ubuntu) ###
 
@@ -48,10 +79,10 @@ This section lists other packages that can be used for extended functionality.
 - If you will want to be able to view automata as PDFs: install [Graphviz](http://www.graphviz.org/Download..php).
 - To perform unrealizable core-finding, LTLMoP currently requires [PicoSAT](http://fmv.jku.at/picosat/) to be installed into an appropriate subdirectory of ``src/lib/cores``, e.g. ``src/lib/cores/picosat-954``.  Be sure to enable trace support (i.e. ``./configure --trace``).  See also [Tips for compiling PicoSAT on Windows](https://gist.github.com/ConstantineLignos/4601835).
 - To use [OMPL](http://ompl.kavrakilab.org/) for motion planning, you will need to install it.
-- If you want to use the ODE simulator (*tested only on Windows and Ubuntu*): 
+- If you want to use the ODE simulator ( **tested only on Windows and Ubuntu** ): 
     - Install pygame, PyOpenGL, and PyODE (see the previous section for library sources)
     - Install the Open Dynamics Engine (ODE):
-        - Get version 0.8 (*no later versions!*).
+        - Get version 0.8 ( **no later versions!** ).
         - If you are installing ODE on Windows, you should download the [source package](http://sourceforge.net/projects/opende/files/), then navigate to the build directory which is populated with different versions of Visual Studio solution folders named vs200X. Open one of these solutions in Visual Studio and build the solution there. This will install ODE on your system.
 
 ## Step 2: Download LTLMoP
@@ -96,6 +127,9 @@ You may want to install [wxGlade](http://sourceforge.net/projects/wxglade/), whi
 
 Note: This trick is from [this page on the wxWidgets Wiki](http://wiki.wxwidgets.org/WxMac-specific_topics#Retina_display_support).
 <br>Note: If this doesn't work, try modifying `/System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Info.plist` instead
+
+### Installing dependencies with MacPorts
+You should be able to just run: `sudo port install python27 py27-numpy py27-polygon py27-scipy py27-wxpython-devel`.
 
 ### Special warning for users of the Aldebaran Nao
 
