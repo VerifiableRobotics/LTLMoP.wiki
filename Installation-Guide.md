@@ -47,11 +47,11 @@ Getting LTLMoP
 
 There are three ways to download a copy of LTLMoP: 
 
-The first option is to download an [up-to-date copy of the LTLMoP development branch](https://github.com/LTLMoP/LTLMoP/zipball/development) (.zip) from GitHub. After downloading, extract the contents of the LTLMoP zip file to the desired install directory.
+- The first option is to download an [up-to-date copy of the LTLMoP development branch](https://github.com/LTLMoP/LTLMoP/zipball/development) (.zip) from GitHub. After downloading, extract the contents of the LTLMoP zip file to the desired install directory.
 
-The second is for Git users to clone the repository by running `git clone https://github.com/LTLMoP/LTLMoP.git`). 
+- The second is for Git users to clone the repository by running `git clone https://github.com/LTLMoP/LTLMoP.git`). 
 
-Lastly, those that wish to automatically set up a development environment for LTLMoP can download and run [this install script](https://rawgithub.com/LTLMoP/LTLMoP/development/dist/LTLMoP_GitHub_Setup.py) (Note: this is the recommended method for ASL members). After downloading, simply run the script in Python. This script will help you get set up with a fork of LTLMoP on GitHub and check it out onto your computer. LTLMoP uses Git for version tracking.  Make sure it is installed on your system (Windows: get [Git for Windows](http://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git), OS X: run `sudo port install git-core`, Ubuntu: install the `git` Synaptic package). 
+- Lastly, those that wish to automatically set up a development environment for LTLMoP can download and run [this install script](https://rawgithub.com/LTLMoP/LTLMoP/development/dist/LTLMoP_GitHub_Setup.py) (Note: this is the recommended method for ASL members). After downloading, simply run the script in Python. This script will help you get set up with a fork of LTLMoP on GitHub and check it out onto your computer. LTLMoP uses Git for version tracking.  Make sure it is installed on your system (Windows: get [Git for Windows](http://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git), OS X: run `sudo port install git-core`, Ubuntu: install the `git` Synaptic package). 
 
 (Note: On Windows, due to write permissions, LTLMoP does not behave well when installed to the `Program Files` directory.  The recommended install directory is `C:\LTLMoP`.)
 ￼￼￼￼￼
