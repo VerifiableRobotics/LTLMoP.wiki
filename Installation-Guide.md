@@ -1,35 +1,39 @@
+# LTLMoP Installation Guide #
+
 LTLMoP is supported on Linux (developed mainly on Ubuntu), Mac OS X (developed mainly on 10.8.x), and Windows (developed mainly on Win7). 
 
-Dependencies (Required)
------------------------
+## Step 1: Install Dependencies ##
 
-This section lists the bare-minimum software that must be installed for LTLMoP to run.
+### Quick Cheat Sheet ###
 
-- **A Java Runtime Environment (JRE) and Java Development Kit (JDK)**
+Listed here is the bare-minimum software that must be installed for LTLMoP to run.
 
-  This may already be installed on your computer; otherwise, see the [Java SE Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or your package manager (e.g. Synaptic on Ubuntu).  
+**For a step-by-step guide on how to install these dependencies, please see the next sections.**
 
-  The JDK is necessary to compile the synthesis subsystem.
-
-  (Note: you may need to manually add the JDK `bin/` folder to your system path.  On Windows, this can be done from the command-line using the command `setx PATH "%PATH%;C:\Program Files\Java\jdkXXXX\bin"` where XXXX is the JDK version number.  Otherwise, see [this page](http://java.com/en/download/help/path.xml) for more information.)
-
-- **Python 2.7+ and libraries**
-  
-  Most versions of Linux come with Python. Packages can be installed using Synaptic Package Manager (which itself can be installed with Ubuntu Software Center). python-numpy, python-scipy and wx-python can then be installed with Synaptic. The Polygon library for Python can be installed using the installer from the [official website](https://bitbucket.org/jraedler/polygon2/downloads).
-
-  For Windows (both 32- and 64-bit), you can use the [official Python installer](http://www.python.org/download/releases/2.7.3/) and [official wxPython installer](http://wxpython.org/download.php#stable) along with [this repository of library binaries](http://www.lfd.uci.edu/~gohlke/pythonlibs/) (be sure to choose the packages for your version and architecture of Python).  Alternatively, for 32-bit Windows, the [Python(x,y) package](http://code.google.com/p/pythonxy/wiki/Downloads#Current_release) is a fairly convenient way to install everything at once (though you may want to disable installation of large unrelated packages like Eclipse).
-
-  For Mac OS X, [MacPorts](http://www.macports.org/install.php) is recommended (though only for users comfortable with the command-line).  Once MacPorts is installed, you can just run `sudo port install python27 py27-numpy py27-polygon py27-scipy py27-wxpython-devel`.
-
-  Regardless of your platform, please make sure the following packages are installed:
+- Programming language environments:
+    - **Java Runtime Environment** (JRE) and **Java Development Kit** (JDK)
+    - **Python 2.7.x**
+- Python libraries:
     - **wxPython** (A cross-platform GUI library)
     - **NumPy** and **SciPy** (Libraries that provide matrix operations and optimization routines)
     - **Polygon** (For decomposition and other polygon operations)
 
+### Step-by-Step Guide (Windows) ###
+  This may already be installed on your computer; otherwise, see the [Java SE Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or your package manager (e.g. Synaptic on Ubuntu).  
+
+  (Note: you may need to manually add the JDK `bin/` folder to your system path.  On Windows, this can be done from the command-line using the command `setx PATH "%PATH%;C:\Program Files\Java\jdkXXXX\bin"` where XXXX is the JDK version number.  Otherwise, see [this page](http://java.com/en/download/help/path.xml) for more information.)
+
+ For Windows (both 32- and 64-bit), you can use the [official Python installer](http://www.python.org/download/releases/2.7.3/) and [official wxPython installer](http://wxpython.org/download.php#stable) along with [this repository of library binaries](http://www.lfd.uci.edu/~gohlke/pythonlibs/) (be sure to choose the packages for your version and architecture of Python).  Alternatively, for 32-bit Windows, the [Python(x,y) package](http://code.google.com/p/pythonxy/wiki/Downloads#Current_release) is a fairly convenient way to install everything at once (though you may want to disable installation of large unrelated packages like Eclipse).
+
   (Note: you may also need to manually add Python to your system path. The procedure is almost identical to the instructions above for adding the Java path, except you will save the path to the Python folder. Python usually places its folder in "C:\PythonXX" where XX is the version number.
 
-￼￼￼￼￼￼￼￼￼￼Other Dependencies (Optional)
------------------------------
+### Step-by-Step Guide (Mac OS X) ###
+  For Mac OS X, [MacPorts](http://www.macports.org/install.php) is recommended (though only for users comfortable with the command-line).  Once MacPorts is installed, you can just run `sudo port install python27 py27-numpy py27-polygon py27-scipy py27-wxpython-devel`.
+
+### Step-by-Step Guide (Ubuntu) ###
+  Most versions of Linux come with Python. Packages can be installed using Synaptic Package Manager (which itself can be installed with Ubuntu Software Center). python-numpy, python-scipy and wx-python can then be installed with Synaptic. The Polygon library for Python can be installed using the installer from the [official website](https://bitbucket.org/jraedler/polygon2/downloads).
+
+### Other Optional Dependencies ###
 
 This section lists other packages that can be used for extended functionality.
 
@@ -42,8 +46,7 @@ This section lists other packages that can be used for extended functionality.
         - Get version 0.8 (*no later versions!*).
         - If you are installing ODE on Windows, you should download the [source package](http://sourceforge.net/projects/opende/files/), then navigate to the build directory which is populated with different versions of Visual Studio solution folders named vs200X. Open one of these solutions in Visual Studio and build the solution there. This will install ODE on your system.
 
-Getting LTLMoP
---------------
+## Step 2: Download LTLMoP
 
 There are three ways to download a copy of LTLMoP: 
 
@@ -55,8 +58,9 @@ There are three ways to download a copy of LTLMoP:
 
 (Note: On Windows, due to write permissions, LTLMoP does not behave well when installed to the `Program Files` directory.  The recommended install directory is `C:\LTLMoP`.)
 ￼￼￼￼￼
+## Step 3: Prepare LTLMoP for first use
 Compiling the Synthesis Subsystem (JTLV/GROne)
-----------------------------------------------
+
 
 This only needs to be done once (unless you upgrade your copy of LTLMoP, in which case you should be sure to do this again!)
 
@@ -66,14 +70,15 @@ This only needs to be done once (unless you upgrade your copy of LTLMoP, in whic
 
 (Note: If you have trouble running the build script, see the instructions in `(LTLMoP install dir)/src/etc/jtlv/JTLV_INSTRUCTIONS`.  Don't forget that the JDK needs to be in your path (see the Dependencies section); if you can't run `javac` successfully from the command-line, the build process will not succeed.)
 
-Addendum: For LTLMoP Developers 
------------------------------------------------------
+Now go check out the tutorial.
+
+## Appendix
+### For LTLMoP Developers 
 
 You may want to install [wxGlade](http://sourceforge.net/projects/wxglade/), which is used for developing the LTLMoP GUIs.
 
 
-Platform-specific Notes
------------------------
+### Platform-specific Notes
 - To get crisp text rendering on Retina Macs, you need to use wxPython >= 2.9 (on MacPorts this may mean you need to use the `py27-wxpython-devel` package) and you need to add the following lines to `Info.plist` inside the `Python.app` package (e.g. `/opt/local/Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app/Contents/Info.plist`):
 
 ```
@@ -84,7 +89,7 @@ Platform-specific Notes
 Note: This trick is from [this page on the wxWidgets Wiki](http://wiki.wxwidgets.org/WxMac-specific_topics#Retina_display_support).
 <br>Note: If this doesn't work, try modifying `/System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Info.plist` instead
 
-Special warning for users of the Aldebaran Nao
-----------------------------------------------
+### Special warning for users of the Aldebaran Nao
+
 - As of Oct. 2012, the Windows Naoqi SDK only supports 32-bit Python installations.
 - As of Oct. 2012, the OS X Naoqi SDK seems to only work with the version of Python shipped with OS X (10.8).  Copying the libraries necessary for LTLMoP from your MacPorts installation to the OS X Python installation directory seems to work okay, despite being kind of scary.
