@@ -17,19 +17,29 @@ Listed here is the bare-minimum software that must be installed for LTLMoP to ru
     - **Polygon** (For decomposition and other polygon operations)
 
 ### Step-by-Step Guide (Windows) ###
-  This may already be installed on your computer; otherwise, see the [Java SE Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or your package manager (e.g. Synaptic on Ubuntu).  
 
-  (Note: you may need to manually add the JDK `bin/` folder to your system path.  On Windows, this can be done from the command-line using the command `setx PATH "%PATH%;C:\Program Files\Java\jdkXXXX\bin"` where XXXX is the JDK version number.  Otherwise, see [this page](http://java.com/en/download/help/path.xml) for more information.)
+1. Java may already be installed on your computer; otherwise, see the [Java SE Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html).  Be sure you have both the JRE and the JDK (you should be able to successfully run both `java` and `javac` from the command prompt).
 
- For Windows (both 32- and 64-bit), you can use the [official Python installer](http://www.python.org/download/releases/2.7.3/) and [official wxPython installer](http://wxpython.org/download.php#stable) along with [this repository of library binaries](http://www.lfd.uci.edu/~gohlke/pythonlibs/) (be sure to choose the packages for your version and architecture of Python).  Alternatively, for 32-bit Windows, the [Python(x,y) package](http://code.google.com/p/pythonxy/wiki/Downloads#Current_release) is a fairly convenient way to install everything at once (though you may want to disable installation of large unrelated packages like Eclipse).
+    **Note:** You may need to manually add the JDK `bin/` folder to your system path.  On Windows, this can be done from the command-line using the command `setx PATH "%PATH%;C:\Program Files\Java\jdkXXXX\bin"` where `XXXX` is the JDK version number.  Otherwise, see [this page](http://java.com/en/download/help/path.xml) for more information.
 
-  (Note: you may also need to manually add Python to your system path. The procedure is almost identical to the instructions above for adding the Java path, except you will save the path to the Python folder. Python usually places its folder in "C:\PythonXX" where XX is the version number.
+1. For Python, you can use the [official Python installer](http://www.python.org/download/releases/2.7.5/) and [official wxPython installer](http://wxpython.org/download.php#stable) along with [this repository of library binaries](http://www.lfd.uci.edu/~gohlke/pythonlibs/) (be sure to choose the packages for your version and architecture of Python).  
+
+    Alternatively, for 32-bit Windows, the [Python(x,y) package](http://code.google.com/p/pythonxy/wiki/Downloads#Current_release) is a fairly convenient way to install everything at once (though you may want to disable installation of large unrelated packages like Eclipse).
+
+    **Note:** You may also need to manually add Python to your system path. The procedure is almost identical to the instructions above for adding the Java path, except you will save the path to the Python folder. Python usually places its folder in `C:\PythonXX` where `XX` is the version number.
+
+1. The Polygon library for Python can be installed using the installer from the [official website](https://bitbucket.org/jraedler/polygon2/downloads).
 
 ### Step-by-Step Guide (Mac OS X) ###
   For Mac OS X, [MacPorts](http://www.macports.org/install.php) is recommended (though only for users comfortable with the command-line).  Once MacPorts is installed, you can just run `sudo port install python27 py27-numpy py27-polygon py27-scipy py27-wxpython-devel`.
 
 ### Step-by-Step Guide (Ubuntu) ###
-  Most versions of Linux come with Python. Packages can be installed using Synaptic Package Manager (which itself can be installed with Ubuntu Software Center). python-numpy, python-scipy and wx-python can then be installed with Synaptic. The Polygon library for Python can be installed using the installer from the [official website](https://bitbucket.org/jraedler/polygon2/downloads).
+
+1. Java may already be installed on your computer; otherwise, see your package manager (e.g. Synaptic on Ubuntu).  You should be able to successfully run both `java` and `javac` from a terminal.
+
+1. Most versions of Linux come with Python pre-installed.  The necessary Python packages can be installed using `sudo apt-get install python-numpy python-scipy wx-python`, or via Synaptic Package Manager (which itself can be installed with Ubuntu Software Center).  
+
+1. The Polygon library for Python can be installed using `pip install Polygon2`.
 
 ### Other Optional Dependencies ###
 
