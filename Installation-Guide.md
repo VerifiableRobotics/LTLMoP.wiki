@@ -26,7 +26,7 @@ This section lists the bare-minimum software that must be installed for LTLMoP t
     - **NumPy** and **SciPy** (Libraries that provide matrix operations and optimization routines)
     - **Polygon** (For decomposition and other polygon operations)
 
-  (Note: you may also need to manually add the Python folder to your system path. Follow the instructions above for adding the Java path. Python usually places its folder in "C:\PythonXX" where XX is the version number.
+  (Note: you may also need to manually add the Python folder to your system path. The procedure is almost identical to the instructions above for adding the Java path, except you will save the path to the Python folder. Python usually places its folder in "C:\PythonXX" where XX is the version number.
 
 ￼￼￼￼￼￼￼￼￼￼Other Dependencies (Optional)
 -----------------------------
@@ -45,9 +45,13 @@ This section lists other packages that can be used for extended functionality.
 Getting LTLMoP
 --------------
 
-Download an [up-to-date copy of the LTLMoP development branch](https://github.com/LTLMoP/LTLMoP/zipball/development) (.zip) from GitHub.  (Alternatively, Git users can clone the repository by running `git clone https://github.com/LTLMoP/LTLMoP.git`)
+There are three ways to download a copy of LTLMoP: 
 
-Extract the contents of the LTLMoP zip file to the desired install directory.
+The first option is to download an [up-to-date copy of the LTLMoP development branch](https://github.com/LTLMoP/LTLMoP/zipball/development) (.zip) from GitHub. After downloading, extract the contents of the LTLMoP zip file to the desired install directory.
+
+The second is for Git users to clone the repository by running `git clone https://github.com/LTLMoP/LTLMoP.git`). 
+
+Lastly, those that wish to automatically set up a development environment for LTLMoP can download and run [this install script](https://rawgithub.com/LTLMoP/LTLMoP/development/dist/LTLMoP_GitHub_Setup.py) (Note: this is the recommended method for ASL members). After downloading, simply run the script in Python. This script will help you get set up with a fork of LTLMoP on GitHub and check it out onto your computer. LTLMoP uses Git for version tracking.  Make sure it is installed on your system (Windows: get [Git for Windows](http://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git), OS X: run `sudo port install git-core`, Ubuntu: install the `git` Synaptic package). 
 
 (Note: On Windows, due to write permissions, LTLMoP does not behave well when installed to the `Program Files` directory.  The recommended install directory is `C:\LTLMoP`.)
 ￼￼￼￼￼
@@ -62,12 +66,10 @@ This only needs to be done once (unless you upgrade your copy of LTLMoP, in whic
 
 (Note: If you have trouble running the build script, see the instructions in `(LTLMoP install dir)/src/etc/jtlv/JTLV_INSTRUCTIONS`.  Don't forget that the JDK needs to be in your path (see the Dependencies section); if you can't run `javac` successfully from the command-line, the build process will not succeed.)
 
-Addendum: Setting Up a LTLMoP Development Environment
+Addendum: For LTLMoP Developers 
 -----------------------------------------------------
 
-- LTLMoP uses Git for version tracking.  Make sure it is installed on your system (Windows: get [Git for Windows](http://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git), OS X: run `sudo port install git-core`, Ubuntu: install the `git` Synaptic package).
-- Download and run [this install script](https://rawgithub.com/LTLMoP/LTLMoP/development/dist/LTLMoP_GitHub_Setup.py) to help you get set up with a fork of LTLMoP on GitHub and check it out onto your computer.
-- You may want to install [wxGlade](http://sourceforge.net/projects/wxglade/), which is used for developing the LTLMoP GUIs.
+You may want to install [wxGlade](http://sourceforge.net/projects/wxglade/), which is used for developing the LTLMoP GUIs.
 
 
 Platform-specific Notes
