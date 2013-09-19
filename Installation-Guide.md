@@ -89,13 +89,23 @@ This section lists other packages that can be used for extended functionality.
 
 There are three ways to download a copy of LTLMoP: 
 
-- The first option is to download an [up-to-date copy of the LTLMoP development branch](https://github.com/LTLMoP/LTLMoP/zipball/development) (.zip) from GitHub. After downloading, extract the contents of the LTLMoP zip file to the desired install directory.
+- **For general users:** 
+    - **Direct download:** Download an [up-to-date copy of the LTLMoP development branch](https://github.com/LTLMoP/LTLMoP/zipball/development) (.zip) from GitHub. After downloading, extract the contents of the .zip file to the desired install directory.
+    - **Via Git:** You can also use Git to clone the repository by running `git clone https://github.com/LTLMoP/LTLMoP.git`. 
 
-- The second is for Git users to clone the repository by running `git clone https://github.com/LTLMoP/LTLMoP.git`). 
+- **For LTLMoP developers:** 
+    - This method of installation will automatically set up a LTLMoP development environment for you (including automatically creating a fork on GitHub and checking it out).
+    - First, make sure you have Git installed.  If you do not, install it as follows:
+        - **Windows:** [Git for Windows](http://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git)
+        - **Mac OS X:** `brew install git` (or, for MacPorts, `sudo port install git-core`)
+        - **Ubuntu:** `sudo apt-get install git`
+    - Download [this install script](https://rawgithub.com/LTLMoP/LTLMoP/development/dist/LTLMoP_GitHub_Setup.py).
+    - Run the script in Python.
+        - **Windows:** Double-click the file.
+        - **Mac OS X:** In a terminal, run `python ~/Downloads/LTLMoP_GitHub_Setup.py` (if you have a different default downloads directory, you will need to change the path).
+        - **Ubuntu:** In a terminal, run `python /path/to/downloaded/file`.
 
-- Lastly, those that wish to automatically set up a development environment for LTLMoP can download and run [this install script](https://rawgithub.com/LTLMoP/LTLMoP/development/dist/LTLMoP_GitHub_Setup.py) (Note: this is the recommended method for ASL members). After downloading, simply run the script in Python. This script will help you get set up with a fork of LTLMoP on GitHub and check it out onto your computer. LTLMoP uses Git for version tracking.  Make sure it is installed on your system (Windows: get [Git for Windows](http://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git), OS X: run `sudo port install git-core`, Ubuntu: install the `git` Synaptic package). 
-
-(Note: On Windows, due to write permissions, LTLMoP does not behave well when installed to the `Program Files` directory.  The recommended install directory is `C:\LTLMoP`.)
+**Warning:** On Windows, due to write permissions, LTLMoP does not behave well when installed to the `Program Files` directory.  The recommended install directory is `C:\LTLMoP`.
 ￼￼￼￼￼
 ## Step 3: Prepare LTLMoP for first use
 Compiling the Synthesis Subsystem (JTLV/GROne)
