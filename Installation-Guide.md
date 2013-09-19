@@ -109,8 +109,11 @@ There are three ways to download a copy of LTLMoP:
 ￼￼￼￼￼
 ## Step 3: Prepare LTLMoP for first use
 
+- Run the `dist/setup.py` script in the LTLMoP folder.
+    - **Windows:** Double-click the file.
+    - **Mac OS X / Ubuntu:** In a terminal, run `python ~/LTLMoP/dist/setup.py` (if you installed LTLMoP to a different directory, you will need to change the path).
 
-Now go check out the tutorial.
+- That's it!  Now go check out the [Tutorial](Tutorial).
 
 ## Appendix
 ### For LTLMoP Developers 
