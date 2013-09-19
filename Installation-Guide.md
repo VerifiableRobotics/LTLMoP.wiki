@@ -112,7 +112,7 @@ There are three ways to download a copy of LTLMoP:
 - Run the `dist/setup.py` script in the LTLMoP folder.
     - **Windows:** Double-click the file.
     - **Mac OS X / Ubuntu:** In a terminal, run `python ~/LTLMoP/dist/setup.py` (if you installed LTLMoP to a different directory, you will need to change the path).
-
+- You will be asked whether you want to install SLURP, the optional natural language processing subsystem.  It is fairly large, so you can skip this step if you don't plan on using it.  You can always come back and run this script again if you change your mind later.
 - That's it!  Now go check out the [Tutorial](Tutorial).
 
 ## Appendix
