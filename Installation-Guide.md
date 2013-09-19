@@ -26,7 +26,7 @@ This section lists the bare-minimum software that must be installed for LTLMoP t
     - **NumPy** and **SciPy** (Libraries that provide matrix operations and optimization routines)
     - **Polygon** (For decomposition and other polygon operations)
 
-  (Note: you may also need to manually add the Python folder to your system path. The procedure is almost identical to the instructions above for adding the Java path, except you will save the path to the Python folder. Python usually places its folder in "C:\PythonXX" where XX is the version number.
+  (Note: you may also need to manually add Python to your system path. The procedure is almost identical to the instructions above for adding the Java path, except you will save the path to the Python folder. Python usually places its folder in "C:\PythonXX" where XX is the version number.
 
 ￼￼￼￼￼￼￼￼￼￼Other Dependencies (Optional)
 -----------------------------
