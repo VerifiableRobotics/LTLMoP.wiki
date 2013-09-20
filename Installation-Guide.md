@@ -66,11 +66,11 @@ This will take about ten minutes.
 
 ### Step-by-Step Guide (Ubuntu) ###
 
-1. Java may already be installed on your computer; otherwise, see your package manager (e.g. Synaptic on Ubuntu).  You should be able to successfully run both `java` and `javac` from a terminal.
+1. Java may already be installed on your computer. If so, you should be able to successfully run both `java` and `javac` from a terminal, otherwise you can install Java from a terminal with `sudo apt-get install default-jre` (or from Synaptic package manager, which can be installed from the Ubuntu Software Center).
 
-1. Most versions of Linux come with Python pre-installed.  The necessary Python packages can be installed using `sudo apt-get install python-numpy python-scipy wx-python`, or via Synaptic Package Manager (which itself can be installed with Ubuntu Software Center).  
+1. Most versions of Linux come with Python pre-installed.  The necessary Python packages can be installed from the terminal using `sudo apt-get install python-numpy python-scipy python-wxtools` (or via Synaptic Package Manager, which itself can be installed from the Ubuntu Software Center).  
 
-1. The Polygon library for Python can be installed using `pip install Polygon2`.
+1. The Polygon library for Python can be installed using `pip install Polygon2` (if you need to install pip you can do so with `sudo apt-get install python-pip`)
 
 ### Other Optional Dependencies ###
 
