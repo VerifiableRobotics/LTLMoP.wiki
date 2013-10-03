@@ -96,7 +96,7 @@ There are three ways to download a copy of LTLMoP:
 - **For LTLMoP developers:** 
     - This method of installation will automatically set up a LTLMoP development environment for you (including automatically creating a fork on GitHub and checking it out).
     - First, make sure you have Git installed.  If you do not, install it as follows:
-        - **Windows:** [Git for Windows](http://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git)
+        - **Windows:** [Git for Windows](http://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git) ( **Note:** Please make sure to leave the default option of `core.autocrlf` enabled)
         - **Mac OS X:** `brew install git` (or, for MacPorts, `sudo port install git-core`)
         - **Ubuntu:** `sudo apt-get install git`
     - Download [this install script](https://rawgithub.com/LTLMoP/LTLMoP/development/dist/LTLMoP_GitHub_Setup.py).
