@@ -1,6 +1,6 @@
 The Executor connects the discrete strategy controller with continuous handler controllers to create a hybrid controller.
 
-<img src="images/execution.png">
+<img src="http://rawgithub.com/wiki/LTLMoP/LTLMoP/images/execution_flowchart.svg">
 
 ### High-level Overview
 In pseudo-code, assuming fast/slow execution for simplicity:
