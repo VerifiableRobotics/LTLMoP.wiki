@@ -117,7 +117,7 @@ Now click on '''Configure''' for the Initialization Handler.
 
 Choose a starting region. We will choose '''r1''' here. 
 
-[[http://ltlmop.github.io/wiki-images/tutorial/chooseInitialRegion.png]]
+[[http://ltlmop.github.io/wiki-images/tutorial/chooseInitialRegion.PNG]]
 
 Click '''OK''' to add our robot. A robot will now be shown here. (1) Click '''OK''' again to close the Configuration window and return back to the main GUI.(2)
 
