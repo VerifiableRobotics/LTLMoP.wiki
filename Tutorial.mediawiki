@@ -115,7 +115,7 @@ Now click on '''Configure''' for the Initialization Handler.
 
 [[http://ltlmop.github.io/wiki-images/tutorial/chooseBasicSim2.png]]
 
-Choose a starting region. We will choose '''r1''' here. 
+Choose a starting region. We will choose '''Classroom1''' here. 
 
 [[http://ltlmop.github.io/wiki-images/tutorial/chooseInitialRegion.PNG]]
 
