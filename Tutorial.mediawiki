@@ -110,7 +110,14 @@ Note that the panel on the left allows you to set up a new experiment without de
 Then we need to choose our robot. Under '''Execution Environment''', click on the '''Add Robot ''' button. Another GUI will pop up.(3) Here we will choose basicSim to be our robot. All the other handlers will be filled in automatically. 
 
 [[http://ltlmop.github.io/wiki-images/tutorial/chooseBasicSim1.png]]
+
+Now click on '''Configure''' for the Initialization Handler. 
+
 [[http://ltlmop.github.io/wiki-images/tutorial/chooseBasicSim2.png]]
+
+Choose a starting region. We will choose '''r1''' here. 
+
+[[http://ltlmop.github.io/wiki-images/tutorial/chooseInitialRegion.png]]
 
 Click '''OK''' to add our robot. A robot will now be shown here. (1) Click '''OK''' again to close the Configuration window and return back to the main GUI.(2)
 
