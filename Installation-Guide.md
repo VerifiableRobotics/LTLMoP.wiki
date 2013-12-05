@@ -1,4 +1,4 @@
-LTLMoP is supported on Linux (developed mainly on Ubuntu), Mac OS X (developed mainly on 10.8.x), and Windows (developed mainly on Win7). If you have any LTLMoP-specific trouble with installation, please feel free to post an [issue](https://github.com/LTLMoP/LTLMoP/issues).
+LTLMoP is supported on Linux (developed mainly on Ubuntu), Mac OS X (developed mainly on 10.9.x), and Windows (developed mainly on Win7). If you have any LTLMoP-specific trouble with installation, please feel free to post an [issue](https://github.com/LTLMoP/LTLMoP/issues).
 
 ## Step 1: Install Dependencies ##
 
