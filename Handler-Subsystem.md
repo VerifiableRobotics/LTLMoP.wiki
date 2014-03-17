@@ -6,7 +6,7 @@
 ## Handlers
 A handler file defines a handler object that interacts with low-level controllers. All handler files are stored in the `lib/handlers` folder. LTLMoP gets access to handlers through interaction with handler subsystem module. User can view and modify the setting of handlers through config editor module.
 
-<center>[[images/hsub1.svg]]</center>
+<center>[[https://rawgithub.com/wiki/LTLMoP/LTLMoP/images/hsub1.svg]]</center>
 <center>''LTLMoP Handler Subsystem Overview''</center>
 
 ###Folder structure:
