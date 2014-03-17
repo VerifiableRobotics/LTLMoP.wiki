@@ -25,6 +25,9 @@ A handler file defines a handler object that interacts with low-level controller
 
 ### Class
 All handlers are a subclass of the Handler object (as defined in `lib/handlers/handlerTemplates.py`), which takes a reference of the [Executor](Executor) object when instantiated. 
+
+<center>[[https://rawgithub.com/wiki/LTLMoP/LTLMoP/images/hsub3.svg]]</center>
+
 * InitHandler: Perform any pre-experiment initialization 
 * SensorHandler: Handle connection to sensors and abstraction (continuous sensor value -> discretized value over proposition(s))
 * ActuatorHandler: Handle connection to actuators and abstraction (discretized actuator value -> continuous action)
@@ -39,6 +42,9 @@ All handlers are a subclass of the Handler object (as defined in `lib/handlers/h
 
 ## Configuration
 All configurations are defined in hsubConfigObjects.py to keep things separated. Each configuration object has a `__repr__()` function for user friendly printing.
+
+<center>[[https://rawgithub.com/wiki/LTLMoP/LTLMoP/images/hsub4.svg]]</center>
+<center>[[https://rawgithub.com/wiki/LTLMoP/LTLMoP/images/hsub2.svg]]</center>
 
 ###Hierarchy (generally, top to bottom):
 * ExperimentConfig
@@ -78,17 +84,15 @@ All configurations are defined in hsubConfigObjects.py to keep things separated.
     * Contains name, description, type, value, and default as determined by performing introspection on the individual handler modules
 
 ## HandlerSubsystem
-* Input: proj (for config file path, prop names, map, etc.) 
+* Input: executor, config file path 
 * Main Method: construct compiled runtimeStr for each handler, instantiate all handlers, string2Method for configEditor(?)
-* prop_mapping maps from prop names to HandlerMethodConfig
+* prop_mapping maps from prop names to handler method string connected with boolean operators
 * Public methods:
-    * setExecutionContext(executor_obj)
-    * initializeHandlers()
+    * prepareHandler()
+    * initializeAllMethods()
     * getSensorValue(sensor_name)
     * setActuatorValue(actuator_name)
     * doMotion(destination_region, robot_name=None)
-    * onProjUpdated()
-    * onMapUpdated()
 
 
 ### Internal Methods
@@ -120,6 +124,3 @@ All configurations are defined in hsubConfigObjects.py to keep things separated.
             .getMin()
             .getMax()
             .reset()
-        * String ("robot_name.h_type.h_name.method_name(para1=val, para2=val)") to MethodObj (given ConfigObject that contains robots, robot_name can be "share")
-        * MethodObj to string (given robot name)
-        * saving??
