@@ -6,8 +6,8 @@
 ## Handlers
 A handler file defines a handler object that interacts with low-level controllers. All handler files are stored in the `lib/handlers` folder. LTLMoP gets access to handlers through interaction with handler subsystem module. User can view and modify the setting of handlers through config editor module.
 
-<center>[[https://rawgithub.com/wiki/LTLMoP/LTLMoP/images/hsub1.svg]]</center>
-<center>''LTLMoP Handler Subsystem Overview''</center>
+<center>[[https://rawgithub.com/wiki/LTLMoP/LTLMoP/images/hsub1.svg]]</center>  
+<br  />
 
 ###Folder structure:
 * `lib/handlers`
@@ -43,7 +43,10 @@ All handlers are a subclass of the Handler object (as defined in `lib/handlers/h
 ## Configuration
 All configurations are defined in hsubConfigObjects.py to keep things separated. Each configuration object has a `__repr__()` function for user friendly printing.
 
-<center>[[https://rawgithub.com/wiki/LTLMoP/LTLMoP/images/hsub4.svg]]</center>
+<center>[[https://rawgithub.com/wiki/LTLMoP/LTLMoP/images/hsub4.svg]]</center>   
+<br  />
+<br  />
+<br  />
 <center>[[https://rawgithub.com/wiki/LTLMoP/LTLMoP/images/hsub2.svg]]</center>
 
 ###Hierarchy (generally, top to bottom):
