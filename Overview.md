@@ -2,7 +2,7 @@ LTLMoP is a modular toolkit for high-level, provably-correct robot control.
 
 This page presents an overview of the system, with links to subcomponents for further detail.
 
-<img src="https://ltlmop.github.com/wiki-images/LTLMoP Overview.linked.svg">
+<img src="https://ltlmop.github.com/wiki-images/LTLMoP%20Overview.linked.svg">
 
 In general, workflow within LTLMoP is as follows:
 
