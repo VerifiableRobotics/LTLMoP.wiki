@@ -1,5 +1,3 @@
-'''NOTE: This page is under construction. Some of the details may be missing for now.'''
--------------------
 == Dependencies ==
 To run SLUGS on Windows, you will need the following libraries and programs:
 * [[Boost|http://www.boost.org/]] - Tested with boost_1_57_0.zip in Dec 2014
