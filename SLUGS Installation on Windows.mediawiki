@@ -19,5 +19,6 @@ BDDFLAGS = $$system(gcc BFAbstractionLibrary/compilerOptionGenerator.c -o /tmp/B
 # Now run <code>qmake Tool.pro</code>
 
 == Compiling SLUGS ==
-# Finally run <code>make release</code> in the directory.
+# Under the '''src''' directory, replace <code>C:/</code> in '''Makefile''' with <code>/cygdrive/c/</code>.
+# Run <code>make release</code> in the directory.
 # Copy '''slugs.exe''' under '''src/release''' into the '''src''' directory. You should be all set.
