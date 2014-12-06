@@ -9,7 +9,7 @@ To run SLUGS on Windows, you will need the following libraries and programs:
 Please download and install Boost and Qt following the official instructions. For the Cygwin Installation, please see the next section Installing CUDD on Windows.
 
 == Installing CUDD on Windows ==
-# First download the [[CUDD library|http://vlsi.colorado.edu/~fabio/]]. Please extract the 'tar.gz' to the 'lib' folder of SLUGS.
+# First download the [[CUDD library|http://vlsi.colorado.edu/~fabio/]] (2.5.0 version). Please extract the 'tar.gz' to the 'lib' folder of SLUGS.
 # Then follow Steps 1-4 [[here|http://www.technical-recipes.com/2011/setting-up-the-cu-decision-diagram-cudd-package-for-windows/]] to compile CUDD on Windows.
 
 == Using qmake with Tool.pro == 
