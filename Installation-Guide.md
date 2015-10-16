@@ -52,8 +52,8 @@ source ~/.bash_profile
 
 1. Ensure you have a java compiler.  Run `javac`; if it asks if you want to install, say yes.
 1. `brew install git`
-1. `brew install python`.  If it complains about having trouble linking, run `brew link --overwrite python`.
-1. Install Numpy and Scipy:
+2. `brew install python`.  If it complains about having trouble linking, run `brew link --overwrite python`.
+3. Install Numpy and Scipy:
 ```
 brew tap samueljohn/python
 brew tap homebrew/science
@@ -62,8 +62,8 @@ brew install numpy scipy
 ```
 This will take about ten minutes.
 1. `brew install wxmac`.  This will take a while (10-20 minutes).
-1. `brew install wxpython`
-1. `pip install Polygon2`
+2. `brew install wxpython`
+3. `pip install Polygon2`
 
 ### Step-by-Step Guide (Ubuntu) ###
 
