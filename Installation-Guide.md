@@ -62,6 +62,7 @@ brew install numpy scipy
 ```
 This will take about ten minutes.
 1. `brew install wxmac`.  This will take a while (10-20 minutes).
+1. `brew install wxpython`
 1. `pip install Polygon2`
 
 ### Step-by-Step Guide (Ubuntu) ###
