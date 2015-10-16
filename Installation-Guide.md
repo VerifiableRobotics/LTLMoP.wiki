@@ -61,6 +61,7 @@ pip-2.7 install nose
 brew install numpy scipy
 ```
 This will take about ten minutes.
+
 1. `brew install wxmac`.  This will take a while (10-20 minutes).
 2. `brew install wxpython`
 3. `pip install Polygon2`
