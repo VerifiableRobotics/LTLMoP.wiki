@@ -68,7 +68,7 @@ This will take about ten minutes.
 
 ### Step-by-Step Guide (Ubuntu) ###
 
-1. Java may already be installed on your computer. If so, you should be able to successfully run both `java` and `javac` from a terminal, otherwise you can install Java from a terminal with `sudo apt-get install default-jre` (or from Synaptic package manager, which can be installed from the Ubuntu Software Center).
+1. Java may already be installed on your computer. If so, you should be able to successfully run both `java` and `javac` from a terminal, otherwise you can install Java from a terminal with `suds apt-get install default-jre` and `suds apt-get install default-jdk` (or from Synaptic package manager, which can be installed from the Ubuntu Software Center).
 
 1. Most versions of Linux come with Python pre-installed.  The necessary Python packages can be installed from the terminal using `sudo apt-get install python-numpy python-scipy python-wxtools` (or via Synaptic Package Manager, which itself can be installed from the Ubuntu Software Center).  
 
