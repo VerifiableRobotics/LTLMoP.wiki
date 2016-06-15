@@ -8,7 +8,7 @@ Please download and install Boost and Qt following the official instructions. Fo
 
 == Installing CUDD on Windows ==
 # First download the [[CUDD library|http://vlsi.colorado.edu/~fabio/]] (2.5.0 version). Please extract the 'tar.gz' to the 'lib' folder of SLUGS.
-# Then follow Steps 1-4 [[here|http://www.technical-recipes.com/2011/setting-up-the-cu-decision-diagram-cudd-package-for-windows/]] to compile CUDD on Windows.
+# Then follow Steps 1-4 [[here|http://www.technical-recipes.com/2011/setting-up-the-cu-decision-diagram-cudd-package-for-windows/]] to compile CUDD on Windows. If <code>make</code> failed, try going into the '''util''' directory and run the <code>make</code> command, then come back to the main directory and do <code>make</code> again.
 
 == Using qmake with Tool.pro == 
 # Open cygwin and type in <code>qmake</code> to check if qmake executable is included in the PATH variable. If not,  find the directory to '''qmake.exe''' and add that to the PATH variable.
